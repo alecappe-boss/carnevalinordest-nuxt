@@ -21,6 +21,7 @@ CREATE TABLE gruppi (
   comune      TEXT REFERENCES comuni(slug),
   fondazione  INTEGER,                 -- anno di fondazione (NULL = non noto)
   storia      TEXT,                    -- testo libero (NULL = da cercare)
+  instagram   TEXT,                    -- nome del profilo Instagram, senza @
   demo        INTEGER NOT NULL DEFAULT 0
 );
 

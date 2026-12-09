@@ -1,0 +1,669 @@
+{
+ "_nota": "Gruppi, comitati, pro loco e associazioni di carnevale trovati tra follower e seguiti di @carnevali_nordest (2026-12-09). Solo profili di enti: niente persone. Il paese è indicato solo dove si ricava dal nome o dall'account.",
+ "gruppi": [
+  {
+   "nome": "Contrada San Giusto",
+   "instagram": "contradasangiusto_"
+  },
+  {
+   "nome": "Amici di Chions",
+   "instagram": "amicidichions",
+   "comune": "Chions",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Comitato Centoni C'è",
+   "instagram": "carro.centoni.ce"
+  },
+  {
+   "nome": "Carnevale a Lignano",
+   "instagram": "carnevale_lignano",
+   "comune": "Lignano Sabbiadoro",
+   "provincia": "udine"
+  },
+  {
+   "nome": "Società Strumnè",
+   "instagram": "societa_strumne"
+  },
+  {
+   "nome": "Mascherata Udinese",
+   "instagram": "mascherata_udinese",
+   "comune": "Udine",
+   "provincia": "udine"
+  },
+  {
+   "nome": "Tiraparaurta e Ridi",
+   "instagram": "_gruppo_tiraparaurtaeridi_",
+   "comune": "Rosà",
+   "provincia": "vicenza"
+  },
+  {
+   "nome": "Gruppo allegorico Selva del Montello",
+   "instagram": "carnevale_selva",
+   "comune": "Selva del Montello",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Belli di Gruppo",
+   "instagram": "belli.di.gruppo"
+  },
+  {
+   "nome": "Gruppo Carro Saccolongo",
+   "instagram": "gruppocarrosaccolongo",
+   "comune": "Saccolongo",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Amissi de Claudio – Gruppo Frazioni Unite",
+   "instagram": "amissi_de_claudio"
+  },
+  {
+   "nome": "NOIdiSALA",
+   "instagram": "gruppocarnevalenoidisala"
+  },
+  {
+   "nome": "Amici di Ponte Crepaldo",
+   "instagram": "gruppo_amici_di_ponte_crepaldo",
+   "comune": "Eraclea",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Pozzomoretto",
+   "instagram": "gruppo_pozzomoretto"
+  },
+  {
+   "nome": "Gruppo giovani Rauscedo",
+   "instagram": "gruppogiovanirauscedo",
+   "comune": "Rauscedo",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Gruppo Ca' Pasquali",
+   "instagram": "gruppo_capasquali",
+   "comune": "Cavallino-Treporti",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo degli Ingestibili",
+   "instagram": "gruppo_degli_ingestibili"
+  },
+  {
+   "nome": "Gruppo Simpatia Musestre",
+   "instagram": "gruppo_simpatia_musestre",
+   "comune": "Musestre",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Amici Carnevale Falzè",
+   "instagram": "amici_carnevale_falze",
+   "comune": "Falzè",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Amici del Carnevale",
+   "instagram": "adc_ceggia",
+   "comune": "Ceggia",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Amici del Carnevale Roncade",
+   "instagram": "amicidelcarnevaleroncade",
+   "comune": "Roncade",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carnevale di Soligo (Quei de Soligo)",
+   "instagram": "queidesoligo",
+   "comune": "Soligo",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Ass. Carnevale che Passione",
+   "instagram": "carnevale_che_passione"
+  },
+  {
+   "nome": "Carnevale Sangiorgese",
+   "instagram": "carnevalesangiorgese"
+  },
+  {
+   "nome": "Carnevaleinsieme Signoressa",
+   "instagram": "carnevaleinsieme_signoressa",
+   "comune": "Signoressa",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carro Parrocchiale di Nervesa della Battaglia",
+   "instagram": "carroparrocchialenervesa",
+   "comune": "Nervesa della Battaglia",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carro Patronato Don Bosco",
+   "instagram": "carropatronatomotta",
+   "comune": "Motta di Livenza",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Associazione TesteMatte APS",
+   "instagram": "testematte_pravisdomini",
+   "comune": "Pravisdomini",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Babbo and Friends APS",
+   "instagram": "babboandfriendsaps"
+  },
+  {
+   "nome": "Associazione Festeggiamenti Sernaglia",
+   "instagram": "festeggiamenti_sernaglia",
+   "comune": "Sernaglia della Battaglia",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carri Allegorici Uniti",
+   "instagram": "ass.carriallegoriciuniti"
+  },
+  {
+   "nome": "Osteria N°1000",
+   "instagram": "osteria_n.1000",
+   "comune": "Jesolo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "I Ragazzi del Basso Piave",
+   "instagram": "iragazzidelbassopiave",
+   "comune": "Jesolo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Dal Santo",
+   "instagram": "gruppocarridalsanto"
+  },
+  {
+   "nome": "I Selvaggi di Gorgo al Monticano",
+   "instagram": "i_selvaggi_di_gorgo",
+   "comune": "Gorgo al Monticano",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "E Anca Oggi Fen Doman",
+   "instagram": "eancaoggifendoman",
+   "comune": "Annone Veneto",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Carri Tombelle",
+   "instagram": "gruppo_carri_tombelle",
+   "comune": "Vigonovo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Il Sasso",
+   "instagram": "gruppoilsasso"
+  },
+  {
+   "nome": "Gruppo Giovanile Montereale",
+   "instagram": "gruppogiovanile"
+  },
+  {
+   "nome": "Amici Forever",
+   "instagram": "gruppo.amiciforever",
+   "comune": "San Stino di Livenza",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "I Tosati de San Gaetano",
+   "instagram": "ass.allegorica_sangaetano"
+  },
+  {
+   "nome": "Ass. Giovani San Giorgio in Brenta",
+   "instagram": "carro_giovani_s.g.br",
+   "comune": "San Giorgio in Brenta",
+   "provincia": "padova"
+  },
+  {
+   "nome": "I Giovani Carristi",
+   "instagram": "i_giovani_carristi"
+  },
+  {
+   "nome": "Carristi Vescovana (I Sbandà del Cao Dé Lae)",
+   "instagram": "carristi_vescovana",
+   "comune": "Vescovana",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Insieme si può",
+   "instagram": "insieme_si_puo23"
+  },
+  {
+   "nome": "The Magic Group",
+   "instagram": "the.magic.group.bagnoli",
+   "comune": "Bagnoli di Sopra",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Pro Giovani Carmignano",
+   "instagram": "progiovani_carmignano",
+   "comune": "Carmignano di Brenta",
+   "provincia": "padova"
+  },
+  {
+   "nome": "La Compagnia dei TiraTardi",
+   "instagram": "compagniadeltiratardi"
+  },
+  {
+   "nome": "Carnevale Villa del Conte",
+   "instagram": "carnevale_villa_del_conte",
+   "comune": "Villa del Conte",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Carnevale in Movimento",
+   "instagram": "carnevale_in_movimento"
+  },
+  {
+   "nome": "Carnevale di Sedico",
+   "instagram": "carnevaledisedico"
+  },
+  {
+   "nome": "Amici in Festa",
+   "instagram": "amici_in__festa"
+  },
+  {
+   "nome": "Gruppo Ca' Savio Centro",
+   "instagram": "gruppo_casavio_centro",
+   "comune": "Cavallino-Treporti",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Quei de Quarto",
+   "instagram": "quei.de.quarto",
+   "comune": "Quarto d'Altino",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "I Sempre Quei (Pontezze)",
+   "instagram": "isemprequei_"
+  },
+  {
+   "nome": "I Fuori Rotta",
+   "instagram": "i.fuori.rotta"
+  },
+  {
+   "nome": "Amici di Merlengo",
+   "instagram": "amicidimerlengo",
+   "comune": "Merlengo",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Giovani di Dese",
+   "instagram": "giovanididese",
+   "comune": "Venezia",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "La Combriccola col Baraonda",
+   "instagram": "lacombriccolacolbaraonda"
+  },
+  {
+   "nome": "I Bei Senza Schei",
+   "instagram": "i_bei_senza_schei"
+  },
+  {
+   "nome": "I Fioi di Campocrose",
+   "instagram": "i_fioi_de_campocrose",
+   "comune": "Mirano",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "I Tosi de Campagna",
+   "instagram": "i_tosi_de_campagna____"
+  },
+  {
+   "nome": "SimpaBersa",
+   "instagram": "simpabersa",
+   "comune": "San Stino di Livenza",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Carro San Rocco - Gaiarine",
+   "instagram": "carrosanrocco_gaiarine",
+   "comune": "Gaiarine",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "I Tosi Dee Casere",
+   "instagram": "itosideecasere"
+  },
+  {
+   "nome": "Quei de Sossan",
+   "instagram": "_quei.de.sossan_"
+  },
+  {
+   "nome": "Gruppo Gioventù Maniago",
+   "instagram": "gruppo_gioventu_maniago",
+   "comune": "Maniago",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Saccolongo Carnival",
+   "instagram": "saccolongocarnival",
+   "comune": "Saccolongo",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Gli Artisti di Pitoch",
+   "instagram": "gli_artistidipitoch"
+  },
+  {
+   "nome": "I Mai Gavari Dito",
+   "instagram": "imaigavariadito"
+  },
+  {
+   "nome": "Fantasilandia",
+   "instagram": "fantasilandia.ceggia",
+   "comune": "Ceggia",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "La Compagnia de Manega Larga",
+   "instagram": "compagnia.de.manegalarga"
+  },
+  {
+   "nome": "Carnevale d'Estate Rosolina Mare",
+   "instagram": "carnevaldestate_rosolinamare",
+   "comune": "Rosolina Mare",
+   "provincia": "rovigo"
+  },
+  {
+   "nome": "Amissi del Zio",
+   "instagram": "amissidelzio"
+  },
+  {
+   "nome": "Brigata Matta",
+   "instagram": "brigatamatta"
+  },
+  {
+   "nome": "La Ciurma dei Caraibi",
+   "instagram": "laciurmadeicaraibi"
+  },
+  {
+   "nome": "Chions Tutti Insieme",
+   "instagram": "chionstuttinsieme",
+   "comune": "Chions",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Gruppo Jolly Joker",
+   "instagram": "jollyjokerperzacco"
+  },
+  {
+   "nome": "Brutte Bestie",
+   "instagram": "brutte_bestie"
+  },
+  {
+   "nome": "Associazione Luna d'Agosto",
+   "instagram": "associazionelunadagosto"
+  },
+  {
+   "nome": "Gli Acchiappasorrisi",
+   "instagram": "gli_acchiappasorrisi"
+  },
+  {
+   "nome": "Giovani Avventurieri 99-88",
+   "instagram": "giovaniavventurieri"
+  },
+  {
+   "nome": "Carnevale a Padova",
+   "instagram": "carnevaleapadova",
+   "comune": "Padova",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Baka APS",
+   "instagram": "associazionebaka_aps",
+   "comune": "Caorle",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Femo & Desfemo",
+   "instagram": "gruppo_femo_e_desfemo"
+  },
+  {
+   "nome": "Ara i Veci",
+   "instagram": "ara_i_veci_"
+  },
+  {
+   "nome": "Quei della Bassa Campagna",
+   "instagram": "queidellabassacampagna"
+  },
+  {
+   "nome": "Comitato Colombere",
+   "instagram": "comitatocolombere"
+  },
+  {
+   "nome": "L'Allegra Comitiva Bidasio",
+   "instagram": "allegracomitivabidasio"
+  },
+  {
+   "nome": "Contrada Boscalto",
+   "instagram": "contradaboscalto"
+  },
+  {
+   "nome": "Mai Stufi del Carnevale",
+   "instagram": "maistufidelcarneval_schiavon",
+   "comune": "Schiavon",
+   "provincia": "vicenza"
+  },
+  {
+   "nome": "Eraclea e l'Allegra Compagnia",
+   "instagram": "ass.carnevale_eraclea",
+   "comune": "Eraclea",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "APS FuoriGiri",
+   "instagram": "aps_fuorigiri",
+   "comune": "Meolo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "I Custodi del Tempo APS",
+   "instagram": "i.custodi.del.tempo.aps"
+  },
+  {
+   "nome": "Gruppo allegorico Santa Maria della Vittoria",
+   "instagram": "allegorici_smv"
+  },
+  {
+   "nome": "Gruppo Carnevalesco Purcaria",
+   "instagram": "ipurcaria"
+  },
+  {
+   "nome": "Gruppo dell'Allegria",
+   "instagram": "gruppo.dellallegria"
+  },
+  {
+   "nome": "Passione Carnevale",
+   "instagram": "passione.carnevale"
+  },
+  {
+   "nome": "Amici di Codevigo",
+   "instagram": "amicidicodevigo",
+   "comune": "Codevigo",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Le Giovani Speranze",
+   "instagram": "legiovanisperanze",
+   "comune": "Eraclea",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "La Carica dei Festaioli",
+   "instagram": "lacaricadeifestaioli"
+  },
+  {
+   "nome": "Associazione Carnevale Nati per Caso",
+   "instagram": "associazione__natipercaso"
+  },
+  {
+   "nome": "Gruppo Lisandrin",
+   "instagram": "gruppolisandrin"
+  },
+  {
+   "nome": "Amici di Levada",
+   "instagram": "amici_di_levada"
+  },
+  {
+   "nome": "Pochi Ma Boni Trevignano APS",
+   "instagram": "pochimabonitrevignano",
+   "comune": "Trevignano",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carnevale Merlengo",
+   "instagram": "merlengocarnevale",
+   "comune": "Merlengo",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Amici di Santa Maria di Piave",
+   "instagram": "gli_amicidisantamariadipiave",
+   "comune": "San Donà di Piave",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Giovani San Giuseppe Treviso",
+   "instagram": "ggsg_carnevalando",
+   "comune": "Treviso",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Società Carnevalesca Caval Bon",
+   "instagram": "societacarnevalescacavalbon"
+  },
+  {
+   "nome": "I Rabaltai",
+   "instagram": "i_rabaltai"
+  },
+  {
+   "nome": "Matti pai Coriandoi",
+   "instagram": "matti_pai_coriandoi"
+  },
+  {
+   "nome": "Karnaval Coriandoli",
+   "instagram": "karnaval_coriandoli"
+  },
+  {
+   "nome": "Magna Coriandoli",
+   "instagram": "magnacoriandoli"
+  },
+  {
+   "nome": "Carnevale Candiana",
+   "instagram": "carnevale_candiana",
+   "comune": "Candiana",
+   "provincia": "padova"
+  },
+  {
+   "nome": "Amici di Via Colombo",
+   "instagram": "amicidiviacolombo",
+   "comune": "Jesolo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Amici di Isiata",
+   "instagram": "amicidiisiata",
+   "comune": "San Donà di Piave",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Amici Carnevale Musano",
+   "instagram": "amici_carnevale_musano",
+   "comune": "Musano",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carnevale Carbonera",
+   "instagram": "carnevale_carbonera",
+   "comune": "Carbonera",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "Carnevali di Marca",
+   "instagram": "carnevali_di_marca"
+  },
+  {
+   "nome": "Fasin Fieste",
+   "instagram": "gruppo_allegorico_fasin_fieste"
+  },
+  {
+   "nome": "Compagnia dell'Onda",
+   "instagram": "compagniadellonda"
+  },
+  {
+   "nome": "La Compagnia Scacco Matto",
+   "instagram": "lacompagniascaccomatto_2025"
+  },
+  {
+   "nome": "Carristi Cappella",
+   "instagram": "carristi_cappella",
+   "comune": "Scorzè",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Carnevale di Castelfranco Veneto",
+   "instagram": "carnevale_castelfranco_veneto",
+   "comune": "Castelfranco Veneto",
+   "provincia": "treviso"
+  },
+  {
+   "nome": "APS Pro Giovani Vajont",
+   "instagram": "progiovanivajont",
+   "comune": "Vajont",
+   "provincia": "pordenone"
+  },
+  {
+   "nome": "Globe Carneval",
+   "instagram": "globe_carneval"
+  },
+  {
+   "nome": "Coriandolando",
+   "instagram": "coriandolando"
+  },
+  {
+   "nome": "La Gang del Crepaldo",
+   "comune": "Eraclea",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "Gruppo Carro Galta",
+   "comune": "Vigonovo",
+   "provincia": "venezia"
+  },
+  {
+   "nome": "20enni New Generation",
+   "comune": "Ceggia",
+   "provincia": "venezia",
+   "instagram": "20enninewgeneration"
+  },
+  {
+   "nome": "Scuola Materna \"Charitas Christi\"",
+   "comune": "Ceggia",
+   "provincia": "venezia",
+   "instagram": "scuola_charitas_christi"
+  },
+  {
+   "nome": "Simpatiche Canaglie",
+   "comune": "Ceggia",
+   "provincia": "venezia",
+   "instagram": "simpatiche_canaglie.2010"
+  },
+  {
+   "nome": "Rivazancana",
+   "comune": "Ceggia",
+   "provincia": "venezia",
+   "instagram": "rivazancana.ceggia"
+  }
+ ]
+}

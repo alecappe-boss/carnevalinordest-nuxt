@@ -1,16 +1,17 @@
 <template>
   <div v-if="g">
     <section class="relative overflow-hidden bg-notte-950 text-white">
-      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug) }" /></div>
+      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
       <div class="absolute inset-0 bg-gradient-to-r from-notte-950 via-notte-950/85 to-notte-950/30" />
       <ConfettiSky :density="25" class="opacity-50" />
       <div class="wrap relative pb-24 pt-8 sm:pb-28 sm:pt-16">
         <div><NuxtLink to="/gruppi" class="inline-flex items-center gap-2 text-sm font-semibold text-white/70 hover:text-white">
           <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6" /></svg> Tutti i gruppi
         </NuxtLink></div>
-        <p class="kicker mt-8 flex text-oro-500 sm:mt-10">{{ g.comune }} · provincia di {{ g.provincia_nome }}</p>
+        <p class="kicker mt-8 flex text-oro-500 sm:mt-10">{{ g.comune ? `${g.comune} · provincia di ${g.provincia_nome}` : 'Gruppo di carnevale' }}</p>
         <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[0.95] sm:text-7xl">{{ g.nome }}</h1>
-        <dl class="mt-8 grid max-w-2xl grid-cols-3 gap-2 sm:mt-10 sm:gap-3">
+        <a v-if="g.instagram" :href="`https://www.instagram.com/${g.instagram}/`" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Seguili su Instagram: @{{ g.instagram }}</a>
+        <dl v-if="fatti.length" class="mt-8 grid max-w-2xl grid-cols-3 gap-2 sm:mt-10 sm:gap-3">
           <div v-for="f in fatti" :key="f.l" class="rounded-2xl bg-white/[0.08] p-4 ring-1 ring-white/10 backdrop-blur">
             <dt class="truncate text-[11px] font-bold uppercase tracking-widest text-white/65 sm:text-xs">{{ f.l }}</dt>
             <dd class="mt-1 font-display text-3xl font-extrabold">{{ f.v }}</dd>
@@ -109,12 +110,12 @@ onMounted(() => addEventListener('keydown', esc, true))
 onBeforeUnmount(() => { removeEventListener('keydown', esc, true); document.documentElement.style.overflow = '' })
 const conta = (ms: any[], t: string) => ms.filter((m) => m.tipo === t).length
 const fatti = computed(() => [
-  { l: 'Dal', v: g.value!.fondazione ?? '—' },
+  { l: 'Dal', v: g.value!.fondazione },
   { l: 'Stagioni', v: g.value!.anni.length },
   { l: 'Contenuti', v: tutti.value.length },
-])
+].filter((f) => f.v))
 useSeoMeta({
-  title: `${g.value!.nome} · gruppo di ${g.value!.comune}`,
-  description: `${g.value!.nome} (${g.value!.comune}, ${g.value!.provincia_nome}): storia, sfilate e galleria di foto e video per ogni stagione di carnevale.`,
+  title: g.value!.comune ? `${g.value!.nome} · ${g.value!.comune}` : g.value!.nome,
+  description: g.value!.comune ? `${g.value!.nome} (${g.value!.comune}, ${g.value!.provincia_nome}): gruppo di carnevale, storia e foto e video di ogni stagione.` : `${g.value!.nome}: gruppo di carnevale del Veneto e del Friuli, con storia e foto e video di ogni stagione.`,
 })
 </script>

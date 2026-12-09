@@ -160,12 +160,12 @@
       </div>
       <div ref="pista" class="mt-10 flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto pb-6 [scrollbar-width:none] active:cursor-grabbing" @scroll.passive="aggiorna" @pointerdown="inizia" @pointermove="trascina" @pointerup="fine" @pointercancel="fine" @click.capture="evitaClic" @dragstart.prevent :style="{ paddingInline: gutter, scrollPaddingInline: gutter }">
         <NuxtLink v-for="g in gruppi?.slice(0, 10)" :key="g.slug" :to="`/gruppi/${g.slug}`" class="group relative w-72 shrink-0 snap-start overflow-hidden rounded-3xl">
-          <div class="aspect-[4/5] transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hue(g.slug) }" /></div>
+          <div class="aspect-[4/5] transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hue(g.slug), senzaEtichetta: true }" /></div>
           <div class="absolute inset-0 bg-gradient-to-t from-notte-950/90 via-notte-950/20 to-transparent" />
           <div class="absolute inset-x-0 bottom-0 p-6 text-white">
-            <p class="text-xs font-bold uppercase tracking-widest text-oro-400">{{ g.comune }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-oro-400">{{ g.comune || 'Gruppo di carnevale' }}</p>
             <p class="mt-1 font-display text-2xl font-extrabold leading-tight">{{ g.nome }}</p>
-            <p class="mt-2 text-sm text-white/70">dal {{ g.fondazione }} · {{ g.n_media }} tra foto e video</p>
+            <p class="mt-2 text-sm text-white/70">{{ g.n_media ? `${g.n_media} tra foto e video` : g.instagram ? `@${g.instagram}` : '' }}</p>
           </div>
         </NuxtLink>
       </div>

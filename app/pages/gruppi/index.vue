@@ -20,13 +20,13 @@
           <!-- su telefono: riga compatta con miniatura a sinistra; da tablet: scheda con foto in alto -->
           <NuxtLink :to="`/gruppi/${g.slug}`" class="card group flex items-center overflow-hidden transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_56px_-24px_rgba(12,20,53,.45)] sm:block">
             <div class="relative aspect-square w-28 shrink-0 self-stretch overflow-hidden sm:aspect-[16/10] sm:w-auto">
-              <div class="h-full transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug) }" /></div>
-              <span class="absolute bottom-4 right-4 hidden rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-notte-900 backdrop-blur sm:inline">{{ g.n_media }} foto e video</span>
+              <div class="h-full transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
+              <span v-if="g.n_media" class="absolute bottom-4 right-4 hidden rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-notte-900 backdrop-blur sm:inline">{{ g.n_media }} foto e video</span>
             </div>
             <div class="min-w-0 px-4 py-3 sm:p-6">
-              <p class="truncate text-[11px] font-bold uppercase tracking-widest text-magenta-600 sm:text-xs">{{ g.comune }}<span class="hidden sm:inline"> · {{ g.provincia_nome }}</span></p>
+              <p class="truncate text-[11px] font-bold uppercase tracking-widest text-magenta-600 sm:text-xs">{{ g.comune || 'Gruppo di carnevale' }}<span v-if="g.provincia_nome" class="hidden sm:inline"> · {{ g.provincia_nome }}</span></p>
               <h2 class="mt-1 text-xl font-extrabold leading-tight sm:mt-2 sm:text-2xl">{{ g.nome }}</h2>
-              <p class="mt-1 text-sm text-notte-700/80 sm:mt-2 sm:text-base">{{ g.fondazione ? `Dal ${g.fondazione}` : 'Fondazione da scoprire' }}<span class="sm:hidden"> · {{ g.n_media }} foto e video</span></p>
+              <p class="mt-1 text-sm text-notte-700/80 sm:mt-2 sm:text-base">{{ g.fondazione ? `Dal ${g.fondazione}` : g.instagram ? `@${g.instagram}` : 'Fondazione da scoprire' }}<span v-if="g.n_media" class="sm:hidden"> · {{ g.n_media }} foto e video</span></p>
             </div>
           </NuxtLink>
         </li>
