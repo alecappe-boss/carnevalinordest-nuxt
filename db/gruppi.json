@@ -15,7 +15,9 @@
     },
     {
       "nome": "Comitato Centoni C'è",
-      "instagram": "carro.centoni.ce"
+      "instagram": "carro.centoni.ce",
+      "comune": "Camposampiero",
+      "provincia": "padova"
     },
     {
       "nome": "Carnevale a Lignano",
@@ -435,7 +437,9 @@
     },
     {
       "nome": "Ara i Veci",
-      "instagram": "ara_i_veci_"
+      "instagram": "ara_i_veci_",
+      "comune": "Villanova di Camposampiero",
+      "provincia": "padova"
     },
     {
       "nome": "Quei della Bassa Campagna",
@@ -733,7 +737,9 @@
       "nome": "Sant'Eulalia Macchietta"
     },
     {
-      "nome": "Amici del Carnevale – Gruppo Giovanni Dal Monte"
+      "nome": "Amici del Carnevale – Gruppo Giovanni Dal Monte",
+      "comune": "Bassano del Grappa",
+      "provincia": "vicenza"
     },
     {
       "nome": "Team Costruttori allo Sbando",
@@ -802,6 +808,21 @@
       "nome": "Gruppo Forever (Parrocchia di Creola)",
       "comune": "Saccolongo",
       "provincia": "padova"
+    },
+    {
+      "nome": "I Ribaltai",
+      "comune": "Crocetta del Montello",
+      "provincia": "treviso"
+    },
+    {
+      "nome": "Gruppo Giovani Camisano",
+      "comune": "Camisano Vicentino",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "La Compagnia dei Confinanti – Gruppo Città di Lonigo",
+      "comune": "Lonigo",
+      "provincia": "vicenza"
     }
   ]
 }
