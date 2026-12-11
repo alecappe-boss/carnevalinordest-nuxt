@@ -42,9 +42,9 @@
       "provincia": "vicenza"
     },
     {
-      "nome": "Gruppo allegorico Selva del Montello",
+      "nome": "Comitato Carnevale Selva di Volpago",
       "instagram": "carnevale_selva",
-      "comune": "Selva del Montello",
+      "comune": "Volpago del Montello",
       "provincia": "treviso"
     },
     {
@@ -131,7 +131,9 @@
     },
     {
       "nome": "Ass. Carnevale che Passione",
-      "instagram": "carnevale_che_passione"
+      "instagram": "carnevale_che_passione",
+      "comune": "Rossano Veneto",
+      "provincia": "vicenza"
     },
     {
       "nome": "Carnevale Sangiorgese",
@@ -823,6 +825,11 @@
       "nome": "La Compagnia dei Confinanti",
       "comune": "Lonigo",
       "provincia": "vicenza"
+    },
+    {
+      "nome": "I Soci De Suisin",
+      "comune": "Solesino",
+      "provincia": "padova"
     }
   ]
 }
