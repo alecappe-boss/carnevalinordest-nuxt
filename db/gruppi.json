@@ -47,17 +47,21 @@
     },
     {
       "nome": "Belli di Gruppo",
-      "instagram": "belli.di.gruppo"
+      "instagram": "belli.di.gruppo",
+      "comune": "Legnaro",
+      "provincia": "padova"
     },
     {
-      "nome": "Carro Saccolongo",
+      "nome": "Circolo Noi di Saccolongo",
       "instagram": "gruppocarrosaccolongo",
       "comune": "Saccolongo",
       "provincia": "padova"
     },
     {
       "nome": "Amissi de Claudio – Gruppo Frazioni Unite",
-      "instagram": "amissi_de_claudio"
+      "instagram": "amissi_de_claudio",
+      "comune": "Bagnoli di Sopra",
+      "provincia": "padova"
     },
     {
       "nome": "NOIdiSALA",
@@ -234,14 +238,16 @@
       "instagram": "i_giovani_carristi"
     },
     {
-      "nome": "Carristi Vescovana (I Sbandà del Cao Dé Lae)",
+      "nome": "I Sbandà Del Cao Dé Læ",
       "instagram": "carristi_vescovana",
       "comune": "Vescovana",
       "provincia": "padova"
     },
     {
       "nome": "Insieme si può",
-      "instagram": "insieme_si_puo23"
+      "instagram": "insieme_si_puo23",
+      "comune": "San Giorgio delle Pertiche",
+      "provincia": "padova"
     },
     {
       "nome": "The Magic Group",
@@ -260,12 +266,6 @@
       "instagram": "compagniadeltiratardi"
     },
     {
-      "nome": "Carnevale Villa del Conte",
-      "instagram": "carnevale_villa_del_conte",
-      "comune": "Villa del Conte",
-      "provincia": "padova"
-    },
-    {
       "nome": "Carnevale in Movimento",
       "instagram": "carnevale_in_movimento"
     },
@@ -275,7 +275,9 @@
     },
     {
       "nome": "Amici in Festa",
-      "instagram": "amici_in__festa"
+      "instagram": "amici_in__festa",
+      "comune": "Galliera Veneta",
+      "provincia": "padova"
     },
     {
       "nome": "Gruppo Ca' Savio Centro",
@@ -339,7 +341,9 @@
     },
     {
       "nome": "I Tosi Dee Casere",
-      "instagram": "itosideecasere"
+      "instagram": "itosideecasere",
+      "comune": "Camposampiero",
+      "provincia": "padova"
     },
     {
       "nome": "Quei de Sossan",
@@ -350,12 +354,6 @@
       "instagram": "gruppo_gioventu_maniago",
       "comune": "Maniago",
       "provincia": "pordenone"
-    },
-    {
-      "nome": "Saccolongo Carnival",
-      "instagram": "saccolongocarnival",
-      "comune": "Saccolongo",
-      "provincia": "padova"
     },
     {
       "nome": "Gli Artisti di Pitoch",
@@ -383,7 +381,9 @@
     },
     {
       "nome": "Amissi del Zio",
-      "instagram": "amissidelzio"
+      "instagram": "amissidelzio",
+      "comune": "Mestrino",
+      "provincia": "padova"
     },
     {
       "nome": "Brigata Matta",
@@ -419,12 +419,8 @@
     },
     {
       "nome": "Giovani Avventurieri 99-88",
-      "instagram": "giovaniavventurieri"
-    },
-    {
-      "nome": "Carnevale a Padova",
-      "instagram": "carnevaleapadova",
-      "comune": "Padova",
+      "instagram": "giovaniavventurieri",
+      "comune": "Cittadella",
       "provincia": "padova"
     },
     {
@@ -481,7 +477,9 @@
     },
     {
       "nome": "I Custodi del Tempo APS",
-      "instagram": "i.custodi.del.tempo.aps"
+      "instagram": "i.custodi.del.tempo.aps",
+      "comune": "Pozzonovo",
+      "provincia": "padova"
     },
     {
       "nome": "Allegorico Santa Maria della Vittoria",
@@ -521,7 +519,9 @@
     },
     {
       "nome": "Associazione Carnevale Nati per Caso",
-      "instagram": "associazione__natipercaso"
+      "instagram": "associazione__natipercaso",
+      "comune": "Cassola",
+      "provincia": "vicenza"
     },
     {
       "nome": "Lisandrin",
@@ -562,8 +562,10 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Matti pai Coriandoi",
-      "instagram": "matti_pai_coriandoi"
+      "nome": "Matti Pai Coriandoli – Gruppo Carnevale Praglia",
+      "instagram": "matti_pai_coriandoi",
+      "comune": "Teolo",
+      "provincia": "padova"
     },
     {
       "nome": "Karnaval Coriandoli",
@@ -572,12 +574,6 @@
     {
       "nome": "Magna Coriandoli",
       "instagram": "magnacoriandoli"
-    },
-    {
-      "nome": "Carnevale Candiana",
-      "instagram": "carnevale_candiana",
-      "comune": "Candiana",
-      "provincia": "padova"
     },
     {
       "nome": "Amici di Via Colombo",
@@ -789,6 +785,21 @@
       "nome": "Comitato Genitori Virtus et Labor",
       "comune": "Martellago",
       "provincia": "venezia"
+    },
+    {
+      "nome": "Amici per Caso Granze",
+      "comune": "Granze",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Regaliamo un Sorriso",
+      "comune": "Grantorto",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Gruppo Forever (Parrocchia di Creola)",
+      "comune": "Saccolongo",
+      "provincia": "padova"
     }
   ]
 }

@@ -24,7 +24,7 @@ db.exec(readFileSync(join(dir, 'schema.sql'), 'utf8'))
 let seed = 20261208
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296)
 const pick = (a) => a[Math.floor(rnd() * a.length)]
-const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const slugify = (s) => s.toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 const province = [
   ['venezia', 'Venezia', 'Veneto', 1], ['treviso', 'Treviso', 'Veneto', 1], ['padova', 'Padova', 'Veneto', 1],
