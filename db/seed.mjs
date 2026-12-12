@@ -30,6 +30,7 @@ const province = [
   ['venezia', 'Venezia', 'Veneto', 1], ['treviso', 'Treviso', 'Veneto', 1], ['padova', 'Padova', 'Veneto', 1],
   ['rovigo', 'Rovigo', 'Veneto', 0], ['vicenza', 'Vicenza', 'Veneto', 0],
   ['pordenone', 'Pordenone', 'Friuli-Venezia Giulia', 0],
+  ['udine', 'Udine', 'Friuli-Venezia Giulia', 0],
 ]
 const comuni = [
   ['Jesolo', 'venezia'], ['Caorle', 'venezia'], ['San Donà di Piave', 'venezia'], ['Musile di Piave', 'venezia'],

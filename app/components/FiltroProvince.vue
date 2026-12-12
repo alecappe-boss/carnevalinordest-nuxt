@@ -4,11 +4,11 @@
     <div class="wrap flex items-center gap-3 py-3">
       <span class="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-notte-900">
         <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z" /></svg>
-        <span class="hidden 2xl:inline">Filtra per provincia</span>
+        <span class="sr-only lg:not-sr-only">Provincia</span>
       </span>
       <span class="h-7 w-px shrink-0 bg-notte-900/15" aria-hidden="true" />
-      <div class="-my-1 flex min-w-0 flex-1 items-center gap-2 overflow-x-auto py-1 [scrollbar-width:none]" role="group" aria-label="Filtra per provincia">
-        <button v-for="o in opzioni" :key="o.slug" type="button" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-[0.95rem] font-bold ring-2 ring-inset transition"
+      <div class="-my-1 flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto py-1 [scrollbar-width:none] lg:gap-2 lg:overflow-visible" role="group" aria-label="Filtra per provincia">
+        <button v-for="o in opzioni" :key="o.slug" type="button" class="inline-flex shrink-0 items-center gap-2 rounded-full px-3 py-1.5 text-[0.9rem] font-bold ring-2 lg:px-2.5 lg:text-sm xl:px-3.5 xl:py-2 xl:text-[0.95rem] ring-inset transition"
           :aria-pressed="modelValue === o.slug"
           :class="modelValue === o.slug ? 'bg-notte-900 text-white ring-notte-900 shadow-md' : 'bg-white text-notte-800 ring-notte-900/15 hover:-translate-y-0.5 hover:ring-notte-900/60'"
           @click="emit('update:modelValue', o.slug)">

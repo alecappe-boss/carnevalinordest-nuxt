@@ -520,9 +520,10 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Fiaschetti Land",
+      "nome": "FiaschettiLand",
       "comune": "Caneva",
-      "provincia": "pordenone"
+      "provincia": "pordenone",
+      "instagram": "fiaschettiland"
     },
     {
       "nome": "Contrada Cavanella",
@@ -695,6 +696,133 @@
       "nome": "Parrocchia di Orcenico Inferiore",
       "comune": "Orcenico Inferiore",
       "provincia": "pordenone"
+    },
+    {
+      "nome": "Quei e Quee del Caro",
+      "comune": "Cavarzere",
+      "provincia": "venezia"
+    },
+    {
+      "nome": "Babbo and Friends APS",
+      "provincia": "rovigo",
+      "comune": "Porto Viro",
+      "instagram": "babboandfriendsaps"
+    },
+    {
+      "nome": "I Bruntulun",
+      "comune": "Fiesso Umbertiano",
+      "provincia": "rovigo"
+    },
+    {
+      "nome": "I Coleri",
+      "comune": "Fiesso Umbertiano",
+      "provincia": "rovigo"
+    },
+    {
+      "nome": "I Nottambuli",
+      "comune": "Fiesso Umbertiano",
+      "provincia": "rovigo"
+    },
+    {
+      "nome": "I Selvaggi",
+      "comune": "Fiesso Umbertiano",
+      "provincia": "rovigo"
+    },
+    {
+      "nome": "La Vecchia Guardia Carnevalesca",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Gli Ultimi del Millennio",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Molina & Company",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Quelli del Centro",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "I Carristi di Santomio",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Quelli dell'Ultimo Banco",
+      "comune": "Malo",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Fuori di Festa",
+      "comune": "Schio",
+      "provincia": "vicenza",
+      "instagram": "amicidelcarnevaleschio"
+    },
+    {
+      "nome": "Giavenale",
+      "instagram": "amicidelcarnevaleschio",
+      "comune": "Schio",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Cà 30",
+      "instagram": "amicidelcarnevaleschio",
+      "comune": "Schio",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Magrè",
+      "instagram": "amicidelcarnevaleschio",
+      "comune": "Schio",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Santa Croce e SS. Trinità",
+      "instagram": "amicidelcarnevaleschio",
+      "comune": "Schio",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Quei de Sossan",
+      "instagram": "_quei.de.sossan_",
+      "comune": "Sossano",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Fasin Fieste",
+      "instagram": "gruppo_allegorico_fasin_fieste",
+      "comune": "Colloredo di Prato",
+      "provincia": "udine"
+    },
+    {
+      "nome": "Chei dal Carneval Trep.p.",
+      "comune": "Treppo Grande",
+      "provincia": "udine"
+    },
+    {
+      "nome": "Treppo Piccolo",
+      "comune": "Treppo Piccolo",
+      "provincia": "udine"
+    },
+    {
+      "nome": "Gruppo Giovedì Grasso di Grions",
+      "comune": "Grions del Torre",
+      "provincia": "udine"
+    },
+    {
+      "nome": "ClanDestino",
+      "comune": "Buja",
+      "provincia": "udine"
+    },
+    {
+      "nome": "L'Officina dei Sogni",
+      "provincia": "padova"
     }
   ]
 }
