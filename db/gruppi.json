@@ -8,12 +8,6 @@
       "provincia": "venezia"
     },
     {
-      "nome": "Amici di Chions",
-      "instagram": "amicidichions",
-      "comune": "Chions",
-      "provincia": "pordenone"
-    },
-    {
       "nome": "Comitato Centoni C'è",
       "instagram": "carro.centoni.ce",
       "comune": "Camposampiero",
@@ -22,12 +16,6 @@
     {
       "nome": "Società Strumnè",
       "instagram": "societa_strumne"
-    },
-    {
-      "nome": "Tiraparaurta e Ridi",
-      "instagram": "_gruppo_tiraparaurtaeridi_",
-      "comune": "Rosà",
-      "provincia": "vicenza"
     },
     {
       "nome": "Comitato Carnevale Selva di Volpago",
@@ -68,12 +56,6 @@
     {
       "nome": "Pozzomoretto",
       "instagram": "gruppo_pozzomoretto"
-    },
-    {
-      "nome": "Giovani Rauscedo",
-      "instagram": "gruppogiovanirauscedo",
-      "comune": "Rauscedo",
-      "provincia": "pordenone"
     },
     {
       "nome": "Gruppo Ca' Pasquali",
@@ -118,12 +100,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Ass. Carnevale che Passione",
-      "instagram": "carnevale_che_passione",
-      "comune": "Rossano Veneto",
-      "provincia": "vicenza"
-    },
-    {
       "nome": "Carnevale Sangiorgese",
       "instagram": "carnevalesangiorgese"
     },
@@ -144,12 +120,6 @@
       "instagram": "carropatronatomotta",
       "comune": "Motta di Livenza",
       "provincia": "treviso"
-    },
-    {
-      "nome": "Associazione TesteMatte APS",
-      "instagram": "testematte_pravisdomini",
-      "comune": "Pravisdomini",
-      "provincia": "pordenone"
     },
     {
       "nome": "Babbo and Friends APS",
@@ -179,7 +149,9 @@
     },
     {
       "nome": "Dal Santo",
-      "instagram": "gruppocarridalsanto"
+      "instagram": "gruppocarridalsanto",
+      "comune": "Prata di Pordenone",
+      "provincia": "pordenone"
     },
     {
       "nome": "I Selvaggi di Gorgo al Monticano",
@@ -204,10 +176,6 @@
       "instagram": "gruppoilsasso"
     },
     {
-      "nome": "Giovanile Montereale",
-      "instagram": "gruppogiovanile"
-    },
-    {
       "nome": "Amici Forever",
       "instagram": "gruppo.amiciforever",
       "comune": "San Stino di Livenza",
@@ -224,10 +192,6 @@
       "instagram": "carro_giovani_s.g.br",
       "comune": "San Giorgio in Brenta",
       "provincia": "padova"
-    },
-    {
-      "nome": "I Giovani Carristi",
-      "instagram": "i_giovani_carristi"
     },
     {
       "nome": "I Sbandà Del Cao Dé Læ",
@@ -342,12 +306,6 @@
       "instagram": "_quei.de.sossan_"
     },
     {
-      "nome": "Gioventù Maniago",
-      "instagram": "gruppo_gioventu_maniago",
-      "comune": "Maniago",
-      "provincia": "pordenone"
-    },
-    {
       "nome": "Gli Artisti di Pitoch",
       "instagram": "gli_artistidipitoch"
     },
@@ -378,12 +336,6 @@
     {
       "nome": "La Ciurma dei Caraibi",
       "instagram": "laciurmadeicaraibi"
-    },
-    {
-      "nome": "Chions Tutti Insieme",
-      "instagram": "chionstuttinsieme",
-      "comune": "Chions",
-      "provincia": "pordenone"
     },
     {
       "nome": "Jolly Joker",
@@ -448,12 +400,6 @@
       "provincia": "padova"
     },
     {
-      "nome": "Mai Stufi del Carnevale",
-      "instagram": "maistufidelcarneval_schiavon",
-      "comune": "Schiavon",
-      "provincia": "vicenza"
-    },
-    {
       "nome": "Eraclea e l'Allegra Compagnia",
       "instagram": "ass.carnevale_eraclea",
       "comune": "Eraclea",
@@ -506,12 +452,6 @@
     {
       "nome": "La Carica dei Festaioli",
       "instagram": "lacaricadeifestaioli"
-    },
-    {
-      "nome": "Associazione Carnevale Nati per Caso",
-      "instagram": "associazione__natipercaso",
-      "comune": "Cassola",
-      "provincia": "vicenza"
     },
     {
       "nome": "Lisandrin",
@@ -588,10 +528,6 @@
       "instagram": "carnevali_di_marca"
     },
     {
-      "nome": "Fasin Fieste",
-      "instagram": "gruppo_allegorico_fasin_fieste"
-    },
-    {
       "nome": "Compagnia dell'Onda",
       "instagram": "compagniadellonda"
     },
@@ -604,12 +540,6 @@
       "instagram": "carristi_cappella",
       "comune": "Scorzè",
       "provincia": "venezia"
-    },
-    {
-      "nome": "APS Pro Giovani Vajont",
-      "instagram": "progiovanivajont",
-      "comune": "Vajont",
-      "provincia": "pordenone"
     },
     {
       "nome": "Globe Carneval",
@@ -721,11 +651,6 @@
       "nome": "Sant'Eulalia Macchietta"
     },
     {
-      "nome": "Amici del Carnevale – Gruppo Giovanni Dal Monte",
-      "comune": "Bassano del Grappa",
-      "provincia": "vicenza"
-    },
-    {
       "nome": "Team Costruttori allo Sbando",
       "comune": "Cornuda",
       "provincia": "treviso"
@@ -799,8 +724,67 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Gruppo Giovani Camisano",
-      "comune": "Camisano Vicentino",
+      "nome": "I Soci De Suisin",
+      "comune": "Solesino",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Gli Intoccabili",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Tappabuchi",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Ultimi Arrivati",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Sopravvissuti",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Intramontabili",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Clan dell'Apocalisse",
+      "comune": "Casale di Scodosia",
+      "provincia": "padova"
+    },
+    {
+      "nome": "Tiraparaurta e Ridi",
+      "instagram": "_gruppo_tiraparaurtaeridi_",
+      "comune": "Rosà",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Ass. Carnevale che Passione",
+      "instagram": "carnevale_che_passione",
+      "comune": "Rossano Veneto",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Mai Stufi del Carnevale",
+      "instagram": "maistufidelcarneval_schiavon",
+      "comune": "Schiavon",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Associazione Carnevale Nati per Caso",
+      "instagram": "associazione__natipercaso",
+      "comune": "Cassola",
+      "provincia": "vicenza"
+    },
+    {
+      "nome": "Amici del Carnevale – Gruppo Giovanni Dal Monte",
+      "comune": "Bassano del Grappa",
       "provincia": "vicenza"
     },
     {
@@ -809,9 +793,57 @@
       "provincia": "vicenza"
     },
     {
-      "nome": "I Soci De Suisin",
-      "comune": "Solesino",
-      "provincia": "padova"
+      "nome": "Amici di Chions",
+      "instagram": "amicidichions",
+      "comune": "Chions",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Giovani Rauscedo",
+      "instagram": "gruppogiovanirauscedo",
+      "comune": "Rauscedo",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Associazione TesteMatte APS",
+      "instagram": "testematte_pravisdomini",
+      "comune": "Pravisdomini",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Gruppo Giovanile Montereale",
+      "instagram": "gruppogiovanile",
+      "comune": "Montereale Valcellina",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "I Giovani Carristi",
+      "instagram": "i_giovani_carristi",
+      "comune": "Prata di Pordenone",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Gioventù Maniago",
+      "instagram": "gruppo_gioventu_maniago",
+      "comune": "Maniago",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Chions Tutti Insieme",
+      "instagram": "chionstuttinsieme",
+      "comune": "Chions",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "APS Pro Giovani Vajont",
+      "instagram": "progiovanivajont",
+      "comune": "Vajont",
+      "provincia": "pordenone"
+    },
+    {
+      "nome": "Parrocchia di Orcenico Inferiore",
+      "comune": "Orcenico Inferiore",
+      "provincia": "pordenone"
     }
   ]
 }

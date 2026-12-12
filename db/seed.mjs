@@ -29,7 +29,7 @@ const slugify = (s) => s.toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe')
 const province = [
   ['venezia', 'Venezia', 'Veneto', 1], ['treviso', 'Treviso', 'Veneto', 1], ['padova', 'Padova', 'Veneto', 1],
   ['rovigo', 'Rovigo', 'Veneto', 0], ['vicenza', 'Vicenza', 'Veneto', 0],
-  ['udine', 'Udine', 'Friuli-Venezia Giulia', 0], ['pordenone', 'Pordenone', 'Friuli-Venezia Giulia', 0],
+  ['pordenone', 'Pordenone', 'Friuli-Venezia Giulia', 0],
 ]
 const comuni = [
   ['Jesolo', 'venezia'], ['Caorle', 'venezia'], ['San Donà di Piave', 'venezia'], ['Musile di Piave', 'venezia'],
@@ -139,7 +139,7 @@ for (const [t, d, c, e, b, s] of news) iNews.run(slugify(t), t, d, c, e, b, s)
 // ── CALENDARIO REALE 2025 e 2026, ricavato dai video del canale YouTube ──────────────────────────
 // Ogni titolo è del tipo «Carnevale Mira (VE) - 18/04/2026»: da lì si ricavano paese, provincia e data.
 // L'orario non c'è nei titoli, quindi resta vuoto; lo stato è «svolta». Il video si collega alla sua sfilata.
-const SIGLE = { VE: 'venezia', TV: 'treviso', PD: 'padova', UD: 'udine', PN: 'pordenone', RO: 'rovigo', GO: 'gorizia', VI: 'vicenza' }
+const SIGLE = { VE: 'venezia', TV: 'treviso', PD: 'padova', PN: 'pordenone', RO: 'rovigo', VI: 'vicenza' }
 // paesi senza sigla nel titolo, e nomi scritti in modo diverso da un video all'altro
 const PROVINCIA_PAESE = { 'Monfalcone': 'gorizia', 'San Donà di Piave': 'venezia', 'Zenson di Piave': 'treviso', 'Eraclea': 'venezia' }
 const NOME_PAESE = (n) => n.replace('Campagnia', 'Campagna').replace(/La Salute ?\/ ?San Giorgio di Livenza/, 'La Salute / San Giorgio di Livenza')
