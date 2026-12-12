@@ -14,10 +14,6 @@
       "provincia": "padova"
     },
     {
-      "nome": "Società Strumnè",
-      "instagram": "societa_strumne"
-    },
-    {
       "nome": "Comitato Carnevale Selva di Volpago",
       "instagram": "carnevale_selva",
       "comune": "Volpago del Montello",
@@ -52,10 +48,6 @@
       "instagram": "gruppo_amici_di_ponte_crepaldo",
       "comune": "Eraclea",
       "provincia": "venezia"
-    },
-    {
-      "nome": "Pozzomoretto",
-      "instagram": "gruppo_pozzomoretto"
     },
     {
       "nome": "Gruppo Ca' Pasquali",
@@ -100,10 +92,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Carnevale Sangiorgese",
-      "instagram": "carnevalesangiorgese"
-    },
-    {
       "nome": "Carnevaleinsieme Signoressa",
       "instagram": "carnevaleinsieme_signoressa",
       "comune": "Signoressa",
@@ -122,18 +110,10 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Babbo and Friends APS",
-      "instagram": "babboandfriendsaps"
-    },
-    {
       "nome": "Associazione Festeggiamenti Sernaglia",
       "instagram": "festeggiamenti_sernaglia",
       "comune": "Sernaglia della Battaglia",
       "provincia": "treviso"
-    },
-    {
-      "nome": "Carri Allegorici Uniti",
-      "instagram": "ass.carriallegoriciuniti"
     },
     {
       "nome": "Osteria N°1000",
@@ -170,10 +150,6 @@
       "instagram": "gruppo_carri_tombelle",
       "comune": "Vigonovo",
       "provincia": "venezia"
-    },
-    {
-      "nome": "Il Sasso",
-      "instagram": "gruppoilsasso"
     },
     {
       "nome": "Amici Forever",
@@ -218,18 +194,6 @@
       "provincia": "padova"
     },
     {
-      "nome": "La Compagnia dei TiraTardi",
-      "instagram": "compagniadeltiratardi"
-    },
-    {
-      "nome": "Carnevale in Movimento",
-      "instagram": "carnevale_in_movimento"
-    },
-    {
-      "nome": "Carnevale di Sedico",
-      "instagram": "carnevaledisedico"
-    },
-    {
       "nome": "Amici in Festa",
       "instagram": "amici_in__festa",
       "comune": "Galliera Veneta",
@@ -254,10 +218,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "I Fuori Rotta",
-      "instagram": "i.fuori.rotta"
-    },
-    {
       "nome": "Amici di Merlengo",
       "instagram": "amicidimerlengo",
       "comune": "Merlengo",
@@ -270,18 +230,10 @@
       "provincia": "venezia"
     },
     {
-      "nome": "I Bei Senza Schei",
-      "instagram": "i_bei_senza_schei"
-    },
-    {
       "nome": "I Fioi di Campocrose",
       "instagram": "i_fioi_de_campocrose",
       "comune": "Mirano",
       "provincia": "venezia"
-    },
-    {
-      "nome": "I Tosi de Campagna",
-      "instagram": "i_tosi_de_campagna____"
     },
     {
       "nome": "SimpaBersa",
@@ -302,26 +254,10 @@
       "provincia": "padova"
     },
     {
-      "nome": "Quei de Sossan",
-      "instagram": "_quei.de.sossan_"
-    },
-    {
-      "nome": "Gli Artisti di Pitoch",
-      "instagram": "gli_artistidipitoch"
-    },
-    {
-      "nome": "I Mai Gavari Dito",
-      "instagram": "imaigavariadito"
-    },
-    {
       "nome": "Fantasilandia",
       "instagram": "fantasilandia.ceggia",
       "comune": "Ceggia",
       "provincia": "venezia"
-    },
-    {
-      "nome": "La Compagnia de Manega Larga",
-      "instagram": "compagnia.de.manegalarga"
     },
     {
       "nome": "Amissi del Zio",
@@ -330,30 +266,10 @@
       "provincia": "padova"
     },
     {
-      "nome": "Brigata Matta",
-      "instagram": "brigatamatta"
-    },
-    {
-      "nome": "La Ciurma dei Caraibi",
-      "instagram": "laciurmadeicaraibi"
-    },
-    {
-      "nome": "Jolly Joker",
-      "instagram": "jollyjokerperzacco"
-    },
-    {
-      "nome": "Brutte Bestie",
-      "instagram": "brutte_bestie"
-    },
-    {
       "nome": "Associazione Luna d'Agosto",
       "instagram": "associazionelunadagosto",
       "comune": "Mogliano Veneto",
       "provincia": "treviso"
-    },
-    {
-      "nome": "Gli Acchiappasorrisi",
-      "instagram": "gli_acchiappasorrisi"
     },
     {
       "nome": "Giovani Avventurieri 99-88",
@@ -368,18 +284,10 @@
       "provincia": "venezia"
     },
     {
-      "nome": "Femo & Desfemo",
-      "instagram": "gruppo_femo_e_desfemo"
-    },
-    {
       "nome": "Ara i Veci",
       "instagram": "ara_i_veci_",
       "comune": "Villanova di Camposampiero",
       "provincia": "padova"
-    },
-    {
-      "nome": "Quei della Bassa Campagna",
-      "instagram": "queidellabassacampagna"
     },
     {
       "nome": "Comitato Colombere",
@@ -424,18 +332,10 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Carnevalesco Purcaria",
-      "instagram": "ipurcaria"
-    },
-    {
       "nome": "Gruppo dell'Allegria",
       "instagram": "gruppo.dellallegria",
       "comune": "Maserada sul Piave",
       "provincia": "treviso"
-    },
-    {
-      "nome": "Passione Carnevale",
-      "instagram": "passione.carnevale"
     },
     {
       "nome": "Amici di Codevigo",
@@ -448,14 +348,6 @@
       "instagram": "legiovanisperanze",
       "comune": "Eraclea",
       "provincia": "venezia"
-    },
-    {
-      "nome": "La Carica dei Festaioli",
-      "instagram": "lacaricadeifestaioli"
-    },
-    {
-      "nome": "Lisandrin",
-      "instagram": "gruppolisandrin"
     },
     {
       "nome": "Amici di Levada",
@@ -482,10 +374,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Società Carnevalesca Caval Bon",
-      "instagram": "societacarnevalescacavalbon"
-    },
-    {
       "nome": "I Rabaltai",
       "instagram": "i_rabaltai",
       "comune": "Crocetta del Montello",
@@ -496,14 +384,6 @@
       "instagram": "matti_pai_coriandoi",
       "comune": "Teolo",
       "provincia": "padova"
-    },
-    {
-      "nome": "Karnaval Coriandoli",
-      "instagram": "karnaval_coriandoli"
-    },
-    {
-      "nome": "Magna Coriandoli",
-      "instagram": "magnacoriandoli"
     },
     {
       "nome": "Amici di Via Colombo",
@@ -524,26 +404,10 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Carnevali di Marca",
-      "instagram": "carnevali_di_marca"
-    },
-    {
-      "nome": "Compagnia dell'Onda",
-      "instagram": "compagniadellonda"
-    },
-    {
-      "nome": "La Compagnia Scacco Matto",
-      "instagram": "lacompagniascaccomatto_2025"
-    },
-    {
       "nome": "Carristi Cappella",
       "instagram": "carristi_cappella",
       "comune": "Scorzè",
       "provincia": "venezia"
-    },
-    {
-      "nome": "Globe Carneval",
-      "instagram": "globe_carneval"
     },
     {
       "nome": "Coriandolando per Pieve",
@@ -586,9 +450,6 @@
       "instagram": "rivazancana.ceggia"
     },
     {
-      "nome": "Carro Bagnolo"
-    },
-    {
       "nome": "Carro Parrocchia Bocca di Strada e S. Maria",
       "comune": "Roncade",
       "provincia": "treviso"
@@ -597,9 +458,6 @@
       "nome": "Contrada Santa Lucia Castagnole",
       "comune": "Paese",
       "provincia": "treviso"
-    },
-    {
-      "nome": "Catena Giramondo"
     },
     {
       "nome": "W el Paron dei Peri",
@@ -617,15 +475,9 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Maron di Bruniera"
-    },
-    {
       "nome": "L'Allegra Compagnia di Porcellengo",
       "comune": "Paese",
       "provincia": "treviso"
-    },
-    {
-      "nome": "NOI-Gruppo Giovani San Giacomo"
     },
     {
       "nome": "Amici di Susegana",
@@ -648,9 +500,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Sant'Eulalia Macchietta"
-    },
-    {
       "nome": "Team Costruttori allo Sbando",
       "comune": "Cornuda",
       "provincia": "treviso"
@@ -671,7 +520,9 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Fiaschetti Land"
+      "nome": "Fiaschetti Land",
+      "comune": "Caneva",
+      "provincia": "pordenone"
     },
     {
       "nome": "Contrada Cavanella",
