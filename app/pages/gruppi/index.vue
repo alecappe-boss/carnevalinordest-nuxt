@@ -20,7 +20,7 @@
           <!-- su telefono: riga compatta con miniatura a sinistra; da tablet: scheda con foto in alto -->
           <NuxtLink :to="`/gruppi/${g.slug}`" class="card group flex items-center overflow-hidden transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_56px_-24px_rgba(12,20,53,.45)] sm:block">
             <div class="relative aspect-square w-28 shrink-0 self-stretch overflow-hidden sm:aspect-[16/10] sm:w-auto">
-              <div class="h-full transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
+              <div class="h-full transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
               <span v-if="g.n_media" class="absolute bottom-4 right-4 hidden rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-notte-900 backdrop-blur sm:inline">{{ g.n_media }} foto e video</span>
             </div>
             <div class="min-w-0 px-4 py-3 sm:p-6">

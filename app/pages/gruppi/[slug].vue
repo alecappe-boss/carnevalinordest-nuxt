@@ -1,7 +1,7 @@
 <template>
   <div v-if="g">
     <section class="relative overflow-hidden bg-notte-950 text-white">
-      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: null, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
+      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
       <div class="absolute inset-0 bg-gradient-to-r from-notte-950 via-notte-950/85 to-notte-950/30" />
       <ConfettiSky :density="25" class="opacity-50" />
       <div class="wrap relative pb-24 pt-8 sm:pb-28 sm:pt-16">
