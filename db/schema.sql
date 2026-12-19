@@ -23,6 +23,7 @@ CREATE TABLE gruppi (
   storia      TEXT,                    -- testo libero (NULL = da cercare)
   foto        TEXT,                    -- percorso della foto di gruppo in public/gruppi
   instagram   TEXT,                    -- nome del profilo Instagram, senza @
+  facebook    TEXT,                    -- URL della pagina Facebook
   demo        INTEGER NOT NULL DEFAULT 0
 );
 

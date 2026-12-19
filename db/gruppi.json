@@ -178,7 +178,7 @@
     {
       "nome": "Insieme si può",
       "instagram": "insieme_si_puo23",
-      "comune": "San Giorgio delle Pertiche",
+      "comune": "Santa Giustina in Colle",
       "provincia": "padova"
     },
     {
@@ -250,6 +250,7 @@
     {
       "nome": "I Tosi Dee Casere",
       "instagram": "itosideecasere",
+      "facebook": "https://www.facebook.com/itosideecasere/",
       "comune": "Camposampiero",
       "provincia": "padova"
     },
@@ -334,6 +335,7 @@
     {
       "nome": "Gruppo dell'Allegria",
       "instagram": "gruppo.dellallegria",
+      "facebook": "https://www.facebook.com/groups/116842918269",
       "comune": "Maserada sul Piave",
       "provincia": "treviso"
     },
@@ -376,6 +378,7 @@
     {
       "nome": "I Rabaltai",
       "instagram": "i_rabaltai",
+      "facebook": "https://www.facebook.com/p/Gruppo-allegorico-i-Rabaltai-100066891840809/",
       "comune": "Crocetta del Montello",
       "provincia": "treviso"
     },
@@ -421,7 +424,8 @@
       "provincia": "venezia"
     },
     {
-      "nome": "Carro Galta",
+      "nome": "Gruppo Carro Galta",
+      "facebook": "https://www.facebook.com/groups/239466435810251/",
       "comune": "Vigonovo",
       "provincia": "venezia"
     },
@@ -450,22 +454,15 @@
       "instagram": "rivazancana.ceggia"
     },
     {
-      "nome": "Carro Parrocchia Bocca di Strada e S. Maria",
-      "comune": "Roncade",
-      "provincia": "treviso"
-    },
-    {
       "nome": "Contrada Santa Lucia Castagnole",
+      "facebook": "https://www.facebook.com/contradaSantaLuciaCastagnole/",
       "comune": "Paese",
       "provincia": "treviso"
     },
     {
-      "nome": "W el Paron dei Peri",
-      "comune": "Altivole",
-      "provincia": "treviso"
-    },
-    {
       "nome": "Fon Fierun",
+      "instagram": "fon_fierun_corbanese",
+      "facebook": "https://www.facebook.com/groups/171198543305/",
       "comune": "Tarzo",
       "provincia": "treviso"
     },
@@ -482,6 +479,7 @@
     },
     {
       "nome": "Amici di Susegana",
+      "facebook": "https://www.facebook.com/p/Amici-di-Susegana-100089480087301/",
       "comune": "Susegana",
       "provincia": "treviso"
     },
@@ -491,18 +489,9 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Giovani Mignagola",
-      "comune": "Carbonera",
-      "provincia": "treviso"
-    },
-    {
       "nome": "Caerano Macchietta – La Gang Sfribollina",
+      "instagram": "lagangsfribollina",
       "comune": "Caerano di San Marco",
-      "provincia": "treviso"
-    },
-    {
-      "nome": "Team Costruttori allo Sbando",
-      "comune": "Cornuda",
       "provincia": "treviso"
     },
     {
@@ -517,6 +506,7 @@
     },
     {
       "nome": "Giovani Nogarè",
+      "facebook": "https://www.facebook.com/GruppoGiovaniCarroNogare/",
       "comune": "Crocetta del Montello",
       "provincia": "treviso"
     },
@@ -553,31 +543,31 @@
     },
     {
       "nome": "Comitato Genitori Virtus et Labor",
+      "facebook": "https://www.facebook.com/p/Comitato-Genitori-Scuola-dellInfanzia-Virtus-et-Labor-e-Nido-Bambi-100083287122388/",
       "comune": "Martellago",
       "provincia": "venezia"
     },
     {
       "nome": "Amici per Caso Granze",
+      "facebook": "https://www.facebook.com/groups/330030074025263/",
       "comune": "Granze",
       "provincia": "padova"
     },
     {
       "nome": "Regaliamo un Sorriso",
+      "instagram": "regaliamo_un_sorriso_",
       "comune": "Grantorto",
       "provincia": "padova"
     },
     {
-      "nome": "Gruppo Forever (Parrocchia di Creola)",
+      "nome": "Creola Forever",
+      "facebook": "https://www.facebook.com/groups/1429635193868322/",
       "comune": "Saccolongo",
       "provincia": "padova"
     },
     {
-      "nome": "I Ribaltai",
-      "comune": "Crocetta del Montello",
-      "provincia": "treviso"
-    },
-    {
       "nome": "I Soci De Suisin",
+      "facebook": "https://www.facebook.com/i.soci.de.suisin/",
       "comune": "Solesino",
       "provincia": "padova"
     },
@@ -636,12 +626,14 @@
       "provincia": "vicenza"
     },
     {
-      "nome": "Amici del Carnevale – Gruppo Giovanni Dal Monte",
+      "nome": "Amici del Carnevale – Gruppo Gianni Dal Monte",
       "comune": "Bassano del Grappa",
+      "instagram": "gruppogiannidalmonte",
       "provincia": "vicenza"
     },
     {
       "nome": "La Compagnia dei Confinanti",
+      "instagram": "iconfinanti",
       "comune": "Lonigo",
       "provincia": "vicenza"
     },
@@ -700,6 +692,7 @@
     },
     {
       "nome": "Quei e Quee del Caro",
+      "instagram": "quei_e_quee_del_caro",
       "comune": "Cavarzere",
       "provincia": "venezia"
     },
@@ -818,6 +811,7 @@
     },
     {
       "nome": "ClanDestino",
+      "facebook": "https://www.facebook.com/p/ClanDestino-100077171652934/",
       "comune": "Buja",
       "provincia": "udine"
     },

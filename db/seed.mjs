@@ -53,11 +53,11 @@ const sfilate = []
 db.exec('DELETE FROM media WHERE demo = 1; DELETE FROM partecipazioni; DELETE FROM gruppi WHERE demo = 1;')
 if (existsSync(join(dir, 'gruppi.json'))) {
   const fotoScelte = existsSync(join(dir, 'foto-gruppi.json')) ? JSON.parse(readFileSync(join(dir, 'foto-gruppi.json'), 'utf8')) : {}
-  const iGrR = db.prepare('INSERT INTO gruppi (slug,nome,comune,instagram,foto,demo) VALUES (?,?,?,?,?,0)')
+  const iGrR = db.prepare('INSERT INTO gruppi (slug,nome,comune,instagram,facebook,foto,demo) VALUES (?,?,?,?,?,?,0)')
   const iComG = db.prepare('INSERT OR IGNORE INTO comuni VALUES (?,?,?)')
   for (const g of JSON.parse(readFileSync(join(dir, 'gruppi.json'), 'utf8')).gruppi) {
     if (g.comune) iComG.run(slugify(g.comune), g.comune, g.provincia)
-    iGrR.run(slugify(g.nome), g.nome, g.comune ? slugify(g.comune) : null, g.instagram ?? null, fotoScelte[g.instagram] ?? null) // solo le foto approvate, in db/foto-gruppi.json
+    iGrR.run(slugify(g.nome), g.nome, g.comune ? slugify(g.comune) : null, g.instagram ?? null, g.facebook ?? null, fotoScelte[g.instagram] ?? fotoScelte[slugify(g.nome)] ?? null) // solo le foto approvate, in db/foto-gruppi.json (chiave: handle Instagram, o slug per i gruppi senza Instagram)
   }
 }
 

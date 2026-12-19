@@ -1,7 +1,7 @@
 <template>
   <div v-if="g">
     <section class="relative overflow-hidden bg-notte-950 text-white">
-      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true }" /></div>
+      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true, posizione: posizioneHero(g.foto) }" /></div>
       <div class="absolute inset-0 bg-gradient-to-r from-notte-950 via-notte-950/85 to-notte-950/30" />
       <ConfettiSky :density="25" class="opacity-50" />
       <div class="wrap relative pb-24 pt-8 sm:pb-28 sm:pt-16">
@@ -11,6 +11,7 @@
         <p class="kicker mt-8 flex text-oro-500 sm:mt-10">{{ g.comune ? `${g.comune} · provincia di ${g.provincia_nome}` : 'Gruppo di carnevale' }}</p>
         <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[0.95] sm:text-7xl">{{ g.nome }}</h1>
         <a v-if="g.instagram" :href="`https://www.instagram.com/${g.instagram}/`" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Seguili su Instagram: @{{ g.instagram }}</a>
+        <a v-else-if="g.facebook" :href="g.facebook" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex"><svg viewBox="0 0 24 24" class="mr-2 h-5 w-5 fill-current" aria-hidden="true"><path :d="fbIcon" /></svg>Seguili su Facebook</a>
         <dl v-if="fatti.length" class="mt-8 grid max-w-2xl grid-cols-3 gap-2 sm:mt-10 sm:gap-3">
           <div v-for="f in fatti" :key="f.l" class="rounded-2xl bg-white/[0.08] p-4 ring-1 ring-white/10 backdrop-blur">
             <dt class="truncate text-[11px] font-bold uppercase tracking-widest text-white/65 sm:text-xs">{{ f.l }}</dt>
@@ -93,6 +94,7 @@
 
 <script setup lang="ts">
 const route = useRoute()
+const fbIcon = useSocial().social.find(s => s.label === 'Facebook')?.icon
 const { data: g } = await useFetch(`/api/gruppi/${route.params.slug}`)
 if (!g.value) throw createError({ statusCode: 404, statusMessage: 'Gruppo non trovato', fatal: true })
 const tutti = computed(() => g.value!.anni.flatMap((a: any) => a.media))
