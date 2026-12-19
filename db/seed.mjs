@@ -32,82 +32,19 @@ const province = [
   ['pordenone', 'Pordenone', 'Friuli-Venezia Giulia', 0],
   ['udine', 'Udine', 'Friuli-Venezia Giulia', 0],
 ]
-const comuni = [
-  ['Jesolo', 'venezia'], ['Caorle', 'venezia'], ['San Donà di Piave', 'venezia'], ['Musile di Piave', 'venezia'],
-  ['Marcon', 'venezia'], ['Spinea', 'venezia'], ['Zelarino', 'venezia'], ['Eraclea', 'venezia'],
-  ['Paese', 'treviso'], ['Vazzola', 'treviso'], ['Motta di Livenza', 'treviso'], ['Castagnole', 'treviso'],
-  ['Zero Branco', 'treviso'], ['Santa Lucia di Piave', 'treviso'],
-  ['Piove di Sacco', 'padova'], ['Abano Terme', 'padova'], ['Cittadella', 'padova'], ['Este', 'padova'],
-  ['Rosolina Mare', 'rovigo'], ['Pojana Maggiore', 'vicenza'], ['Lignano Sabbiadoro', 'udine'], ['Prata di Pordenone', 'pordenone'],
-]
-const gruppiBase = [
-  ['I Mattacchioni', 'Jesolo'], ['Amici del Carro', 'Musile di Piave'], ['Gruppo Coriandoli', 'Paese'],
-  ['Carristi del Piave', 'San Donà di Piave'], ['Le Maschere Blu', 'Caorle'], ['I Sempre in Festa', 'Vazzola'],
-  ['Gruppo Fantasia', 'Marcon'], ['Allegra Brigata', 'Spinea'], ['I Giovani Carristi', 'Motta di Livenza'],
-  ['Gruppo Stella Filante', 'Castagnole'], ['Quei della Piazza', 'Zero Branco'], ['Compagnia del Sorriso', 'Piove di Sacco'],
-  ['Gli Scalmanati', 'Cittadella'], ['Amici di Via Roma', 'Eraclea'], ['Gruppo Girandola', 'Santa Lucia di Piave'],
-  ['I Folli del Mare', 'Rosolina Mare'], ['Carro Arlecchino', 'Pojana Maggiore'], ['Gruppo Aquilone', 'Prata di Pordenone'],
-]
-const storie = [
-  'Nato da un gruppo di amici che costruivano il primo carro in un garage, oggi conta oltre cento figuranti.',
-  'Il gruppo prende il nome da una vecchia osteria del paese e sfila ogni anno con un tema diverso.',
-  'Fondato da alcune famiglie del quartiere, ha ricevuto più volte il premio per il carro più originale.',
-  null,
-]
-
 const ins = (sql) => db.prepare(sql)
 const iProv = ins('INSERT INTO province VALUES (?,?,?,?)')
 for (const p of province) iProv.run(...p)
-const iCom = ins('INSERT INTO comuni VALUES (?,?,?)')
-for (const [n, p] of comuni) iCom.run(slugify(n), n, p)
+const iCom = ins('INSERT OR IGNORE INTO comuni VALUES (?,?,?)')
 
-const iGr = ins('INSERT INTO gruppi (slug,nome,comune,fondazione,storia,demo) VALUES (?,?,?,?,?,1)')
-const gruppi = gruppiBase.map(([nome, comune], i) => {
-  const r = iGr.run(slugify(nome), nome, slugify(comune), 1975 + Math.floor(rnd() * 45), storie[i % storie.length])
-  return { id: Number(r.lastInsertRowid), nome, comune: slugify(comune) }
-})
-
-// domeniche dal 10 gennaio al 1 marzo di un anno
-const domeniche = (anno) => {
-  const out = []
-  for (let d = new Date(Date.UTC(anno, 0, 10)); d <= new Date(Date.UTC(anno, 2, 1)); d.setUTCDate(d.getUTCDate() + 1))
-    if (d.getUTCDay() === 0) out.push(d.toISOString().slice(0, 10))
-  return out
-}
-
-const iSf = ins('INSERT INTO sfilate (anno,data,orario,comune,titolo,stato,nuova_data,note,percorso,demo) VALUES (?,?,?,?,?,?,?,?,?,1)')
-const iPart = ins('INSERT OR IGNORE INTO partecipazioni VALUES (?,?)')
-const iMed = ins('INSERT INTO media (gruppo,sfilata,anno,tipo,titolo,url,tonalita,demo) VALUES (?,?,?,?,?,NULL,?,1)')
+// ── CALENDARIO 2027 REALE (db/sfilate-2027.json): locandine dei comitati e segnalazioni dei lettori ──
 const sfilate = []
-for (const anno of [2025, 2026, 2027]) {
-  const dom = domeniche(anno)
-  for (const [i, [nome]] of comuni.entries()) {
-    const slug = slugify(nome)
-    // scheda di esempio solo per metà dei paesi (senza rnd, per non cambiare gli altri dati): gli altri mostrano «in arrivo»
-    const scheda = i % 2 === 0 ? [`Partenza da via Roma, giro del centro e arrivo in piazza a ${nome}.`] : [null]
-    const data = pick(dom)
-    let stato = anno < 2027 ? 'svolta' : 'in programma'
-    let nuova = null, note = null
-    if (anno === 2027) {
-      const x = rnd()
-      if (x < 0.35) stato = 'confermata'
-      else if (x < 0.45) { stato = 'rinviata'; nuova = pick(dom); note = 'Rinviata per maltempo.' }
-    }
-    const ora = pick(['14:00', '14:30', '15:00'])
-    // 2025 e 2026 sono il calendario reale (ricavato dai video, più sotto): qui il calendario di prova è solo il 2027,
-    // ma i numeri casuali si estraggono comunque, così i dati di prova restano identici
-    const id = anno === 2027 ? Number(iSf.run(anno, data, ora, slug, `Carnevale di ${nome} ${anno}`, stato, nuova, note, ...scheda).lastInsertRowid) : null
-    sfilate.push({ id, anno, comune: slug, nome })
-    const locali = gruppi.filter((g) => g.comune === slug)
-    const altri = gruppi.filter((g) => g.comune !== slug).sort(() => rnd() - 0.5).slice(0, 2 + Math.floor(rnd() * 3))
-    for (const g of [...locali, ...altri]) {
-      if (id) iPart.run(id, g.id)
-      if (stato === 'svolta') {
-        const nf = 2 + Math.floor(rnd() * 5)
-        for (let k = 1; k <= nf; k++) iMed.run(g.id, id, anno, 'foto', `${g.nome} a ${nome} ${anno} — foto ${k}`, Math.floor(rnd() * 360))
-        if (rnd() < 0.6) iMed.run(g.id, id, anno, 'video', `${g.nome} a ${nome} ${anno} — video`, Math.floor(rnd() * 360))
-      }
-    }
+{
+  const iSf = ins("INSERT INTO sfilate (anno,data,orario,comune,titolo,stato,note,demo) VALUES (2027,?,NULL,?,?,'in programma',?,0)")
+  for (const s of JSON.parse(readFileSync(join(dir, 'sfilate-2027.json'), 'utf8')).sfilate) {
+    iCom.run(slugify(s.comune), s.comune, s.provincia)
+    const id = Number(iSf.run(s.data, slugify(s.comune), 'Carnevale di ' + s.comune + ' 2027', s.note ?? null).lastInsertRowid)
+    sfilate.push({ id, anno: 2027, comune: slugify(s.comune), nome: s.comune })
   }
 }
 
@@ -115,11 +52,12 @@ for (const anno of [2025, 2026, 2027]) {
 // I gruppi di prova qui sopra servivano solo a mantenere identici i numeri casuali: si tolgono, con le loro foto di prova.
 db.exec('DELETE FROM media WHERE demo = 1; DELETE FROM partecipazioni; DELETE FROM gruppi WHERE demo = 1;')
 if (existsSync(join(dir, 'gruppi.json'))) {
+  const fotoScelte = existsSync(join(dir, 'foto-gruppi.json')) ? JSON.parse(readFileSync(join(dir, 'foto-gruppi.json'), 'utf8')) : {}
   const iGrR = db.prepare('INSERT INTO gruppi (slug,nome,comune,instagram,foto,demo) VALUES (?,?,?,?,?,0)')
   const iComG = db.prepare('INSERT OR IGNORE INTO comuni VALUES (?,?,?)')
   for (const g of JSON.parse(readFileSync(join(dir, 'gruppi.json'), 'utf8')).gruppi) {
     if (g.comune) iComG.run(slugify(g.comune), g.comune, g.provincia)
-    iGrR.run(slugify(g.nome), g.nome, g.comune ? slugify(g.comune) : null, g.instagram ?? null, g.instagram && existsSync(join(dir, '..', 'public', 'gruppi', g.instagram + '.jpg')) ? '/gruppi/' + g.instagram + '.jpg' : null)
+    iGrR.run(slugify(g.nome), g.nome, g.comune ? slugify(g.comune) : null, g.instagram ?? null, fotoScelte[g.instagram] ?? null) // solo le foto approvate, in db/foto-gruppi.json
   }
 }
 

@@ -1,0 +1,361 @@
+{
+ "sfilate": [
+  {
+   "data": "2027-01-10",
+   "comune": "Castagnole",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-01-10",
+   "comune": "Cimadolmo",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-16",
+   "comune": "Istrana",
+   "provincia": "treviso",
+   "note": "Sera"
+  },
+  {
+   "data": "2027-01-16",
+   "comune": "Vazzola",
+   "provincia": "treviso",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-01-17",
+   "comune": "Vedelago",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-17",
+   "comune": "Villorba",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-17",
+   "comune": "Volpago del Montello",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-01-23",
+   "comune": "Crocetta del Montello",
+   "provincia": "treviso",
+   "note": "Tardo pomeriggio"
+  },
+  {
+   "data": "2027-01-23",
+   "comune": "Marano Vicentino",
+   "provincia": "vicenza",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-01-23",
+   "comune": "Meolo",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-01-24",
+   "comune": "Camposampiero",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-01-24",
+   "comune": "Carbonera",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-24",
+   "comune": "Casale sul Sile",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-01-24",
+   "comune": "Giavera del Montello",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-24",
+   "comune": "Zero Branco",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Campodarsego",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Riese Pio X",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Santa Lucia di Piave",
+   "provincia": "treviso",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Valdobbiadene",
+   "provincia": "treviso",
+   "note": "Tardo pomeriggio"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Casale di Scodosia",
+   "provincia": "padova",
+   "note": "Corsi mascherati"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Fellette",
+   "provincia": "vicenza",
+   "note": "Frazione di Romano d’Ezzelino"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Lonigo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Montebelluna",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Ponte San Nicolò",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "San Stino di Livenza",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Sarcedo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-05",
+   "comune": "Lido di Venezia",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-05",
+   "comune": "Thiene",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Castelfranco Veneto",
+   "provincia": "treviso",
+   "note": "Diurna e notturna"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Falzè di Trevignano",
+   "provincia": "treviso",
+   "note": "Sera"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Gaiarine",
+   "provincia": "treviso",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Marghera",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Maserada sul Piave",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Schio",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Spresiano",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Bassano del Grappa",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Campalto",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Casale di Scodosia",
+   "provincia": "padova",
+   "note": "Corsi mascherati"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Fontanelle",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Thiene",
+   "provincia": "vicenza",
+   "note": "Diurna"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Vittorio Veneto",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Casale di Scodosia",
+   "provincia": "padova",
+   "note": "Carnevale dei bambini"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Ceggia",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Cittadella",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Conegliano",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Loreggia",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-09",
+   "comune": "Treviso",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-13",
+   "comune": "Caorle",
+   "provincia": "venezia",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-02-13",
+   "comune": "Presina",
+   "provincia": "padova",
+   "note": "Frazione di Piazzola sul Brenta"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Borgoricco",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Castelbaldo",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Onara",
+   "provincia": "padova",
+   "note": "Frazione di Tombolo"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Ponte della Muda",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Sernaglia della Battaglia",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-14",
+   "comune": "Stra",
+   "provincia": "venezia",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-20",
+   "comune": "Farra di Soligo",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-21",
+   "comune": "Nervesa della Battaglia",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-27",
+   "comune": "Pieve di Soligo",
+   "provincia": "treviso",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-28",
+   "comune": "Arcade",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-28",
+   "comune": "Jesolo",
+   "provincia": "venezia",
+   "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-03-06",
+   "comune": "Merlengo",
+   "provincia": "treviso",
+   "note": "Sera"
+  },
+  {
+   "data": "2027-03-21",
+   "comune": "Piove di Sacco",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-04-03",
+   "comune": "Codevigo",
+   "provincia": "padova",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-04-03",
+   "comune": "Prata di Pordenone",
+   "provincia": "pordenone",
+   "note": "Notturna"
+  },
+  {
+   "data": "2027-05-08",
+   "comune": "Albignasego",
+   "provincia": "padova",
+   "note": "Notturna"
+  }
+ ]
+}

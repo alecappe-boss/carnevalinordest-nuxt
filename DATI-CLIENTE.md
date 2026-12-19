@@ -26,4 +26,4 @@ Sito personale (non un'azienda): racconta le sfilate di carnevale di Veneto e Fr
 
 ## Dati
 - Database SQLite in `db/carnevali.sqlite`, schema in `db/schema.sql`, `npm run db:seed` lo ricrea.
-- TUTTI i gruppi, sfilate, foto/video e notizie sono FITTIZI (colonna demo = 1). Province e comuni sono reali.
+- Il calendario 2027 è reale (db/sfilate-2027.json: locandine e segnalazioni). Sono FITTIZI gruppi di prova, foto/video e notizie sono FITTIZI (colonna demo = 1). Province e comuni sono reali.

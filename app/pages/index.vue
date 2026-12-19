@@ -42,7 +42,7 @@
               </div>
               <div class="min-w-0">
                 <h2 class="flex items-center gap-2 text-2xl font-extrabold leading-tight sm:text-3xl">{{ prossima.comune }}<svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 text-magenta-500 transition-transform group-hover/sfilata:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></h2>
-                <p class="text-notte-700/80">{{ giornoSett(dataEff(prossima)) }} · ore {{ prossima.orario }} · prov. {{ prossima.provincia_nome }}</p>
+                <p class="text-notte-700/80">{{ giornoSett(dataEff(prossima)) }}<template v-if="prossima.orario"> · ore {{ prossima.orario }}</template> · prov. {{ prossima.provincia_nome }}</p>
               </div>
             </NuxtLink>
 
@@ -53,7 +53,7 @@
                 <p class="mt-1 text-xs font-bold uppercase tracking-wider text-oro-500">{{ meseNome(dataEff(prossima)).slice(0, 3) }}</p>
               </div>
               <div class="min-w-0 flex-1">
-                <p class="text-notte-700/80">{{ giornoSett(dataEff(prossima)) }} · ore {{ prossima.orario }}</p>
+                <p class="text-notte-700/80">{{ giornoSett(dataEff(prossima)) }}<template v-if="prossima.orario"> · ore {{ prossima.orario }}</template></p>
                 <ul class="-mx-3 mt-1">
                   <li v-for="x in primeRighe" :key="x.comune"><SfilataRiga :x="x" :to="linkSfilata(x)" /></li>
                 </ul>
@@ -111,7 +111,7 @@
             </div>
             <div class="min-w-0 flex-1">
               <p class="truncate font-display text-xl font-bold">{{ s.comune }}</p>
-              <p class="text-sm text-notte-700/80">{{ giornoSett(dataEff(s)) }} · ore {{ s.orario }} · {{ s.provincia_nome }}</p>
+              <p class="text-sm text-notte-700/80">{{ giornoSett(dataEff(s)) }}<template v-if="s.orario"> · ore {{ s.orario }}</template> · {{ s.provincia_nome }}</p>
               <StatoBadge :stato="s.stato" class="mt-2" />
             </div>
           </NuxtLink>
