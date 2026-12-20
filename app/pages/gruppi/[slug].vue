@@ -12,6 +12,7 @@
         <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[0.95] sm:text-7xl">{{ g.nome }}</h1>
         <a v-if="g.instagram" :href="`https://www.instagram.com/${g.instagram}/`" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Seguili su Instagram: @{{ g.instagram }}</a>
         <a v-else-if="g.facebook" :href="g.facebook" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex"><svg viewBox="0 0 24 24" class="mr-2 h-5 w-5 fill-current" aria-hidden="true"><path :d="fbIcon" /></svg>Seguili su Facebook</a>
+        <a v-else-if="g.sito" :href="g.sito" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Visita il sito del carnevale</a>
         <dl v-if="fatti.length" class="mt-8 grid max-w-2xl grid-cols-3 gap-2 sm:mt-10 sm:gap-3">
           <div v-for="f in fatti" :key="f.l" class="rounded-2xl bg-white/[0.08] p-4 ring-1 ring-white/10 backdrop-blur">
             <dt class="truncate text-[11px] font-bold uppercase tracking-widest text-white/65 sm:text-xs">{{ f.l }}</dt>

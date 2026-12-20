@@ -1,7 +1,7 @@
 export default defineEventHandler((event) => {
   const slug = getRouterParam(event, 'slug')
   const g = one(
-    `SELECT g.id, g.slug, g.nome, g.fondazione, g.storia, g.instagram, g.facebook, g.foto, c.nome AS comune, p.nome AS provincia_nome
+    `SELECT g.id, g.slug, g.nome, g.fondazione, g.storia, g.instagram, g.facebook, g.sito, g.foto, c.nome AS comune, p.nome AS provincia_nome
        FROM gruppi g LEFT JOIN comuni c ON c.slug = g.comune LEFT JOIN province p ON p.slug = c.provincia WHERE g.slug = ?`, slug)
   if (!g) throw createError({ statusCode: 404, statusMessage: 'Gruppo non trovato' })
   const media = all('SELECT id, anno, tipo, titolo, url, tonalita, sfilata FROM media WHERE gruppo = ? ORDER BY anno DESC, id', g.id)

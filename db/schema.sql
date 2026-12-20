@@ -24,6 +24,7 @@ CREATE TABLE gruppi (
   foto        TEXT,                    -- percorso della foto di gruppo in public/gruppi
   instagram   TEXT,                    -- nome del profilo Instagram, senza @
   facebook    TEXT,                    -- URL della pagina Facebook
+  sito        TEXT,                    -- URL del sito web
   demo        INTEGER NOT NULL DEFAULT 0
 );
 

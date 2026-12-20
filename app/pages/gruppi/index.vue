@@ -26,7 +26,7 @@
             <div class="min-w-0 px-4 py-3 sm:p-6">
               <p class="truncate text-[11px] font-bold uppercase tracking-widest text-magenta-600 sm:text-xs">{{ g.comune || 'Gruppo di carnevale' }}<span v-if="g.provincia_nome" class="hidden sm:inline"> · {{ g.provincia_nome }}</span></p>
               <h2 class="mt-1 text-xl font-extrabold leading-tight sm:mt-2 sm:text-2xl">{{ g.nome }}</h2>
-              <p class="mt-1 text-sm text-notte-700/80 sm:mt-2 sm:text-base"><template v-if="g.fondazione">Dal {{ g.fondazione }}</template><template v-else-if="g.instagram">@{{ g.instagram }}</template><span v-else-if="g.facebook" class="inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true"><path :d="fbIcon" /></svg>Facebook</span><template v-else>Fondazione da scoprire</template><span v-if="g.n_media" class="sm:hidden"> · {{ g.n_media }} foto e video</span></p>
+              <p class="mt-1 text-sm text-notte-700/80 sm:mt-2 sm:text-base"><template v-if="g.fondazione">Dal {{ g.fondazione }}</template><template v-else-if="g.instagram">@{{ g.instagram }}</template><span v-else-if="g.facebook" class="inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true"><path :d="fbIcon" /></svg>Facebook</span><template v-else-if="g.sito">{{ g.sito.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '') }}</template><template v-else>Fondazione da scoprire</template><span v-if="g.n_media" class="sm:hidden"> · {{ g.n_media }} foto e video</span></p>
             </div>
           </NuxtLink>
         </li>

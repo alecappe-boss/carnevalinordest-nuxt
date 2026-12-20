@@ -484,17 +484,6 @@
       "provincia": "treviso"
     },
     {
-      "nome": "Giovani Anni '50 Silea",
-      "comune": "Silea",
-      "provincia": "treviso"
-    },
-    {
-      "nome": "Caerano Macchietta – La Gang Sfribollina",
-      "instagram": "lagangsfribollina",
-      "comune": "Caerano di San Marco",
-      "provincia": "treviso"
-    },
-    {
       "nome": "Sanvecarri",
       "comune": "San Vendemiano",
       "provincia": "treviso"
@@ -573,31 +562,37 @@
     },
     {
       "nome": "Gli Intoccabili",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
     {
       "nome": "Tappabuchi",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
     {
       "nome": "Ultimi Arrivati",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
     {
       "nome": "Sopravvissuti",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
     {
       "nome": "Intramontabili",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
     {
       "nome": "Clan dell'Apocalisse",
+      "instagram": "carnevaledelveneto",
       "comune": "Casale di Scodosia",
       "provincia": "padova"
     },
@@ -687,6 +682,7 @@
     },
     {
       "nome": "Parrocchia di Orcenico Inferiore",
+      "facebook": "https://www.facebook.com/groups/3472683209724447",
       "comune": "Orcenico Inferiore",
       "provincia": "pordenone"
     },
@@ -704,51 +700,61 @@
     },
     {
       "nome": "I Bruntulun",
+      "facebook": "https://www.facebook.com/prolocofiesso/",
       "comune": "Fiesso Umbertiano",
       "provincia": "rovigo"
     },
     {
       "nome": "I Coleri",
+      "facebook": "https://www.facebook.com/prolocofiesso/",
       "comune": "Fiesso Umbertiano",
       "provincia": "rovigo"
     },
     {
       "nome": "I Nottambuli",
+      "facebook": "https://www.facebook.com/prolocofiesso/",
       "comune": "Fiesso Umbertiano",
       "provincia": "rovigo"
     },
     {
       "nome": "I Selvaggi",
+      "facebook": "https://www.facebook.com/prolocofiesso/",
       "comune": "Fiesso Umbertiano",
       "provincia": "rovigo"
     },
     {
       "nome": "La Vecchia Guardia Carnevalesca",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
     {
       "nome": "Gli Ultimi del Millennio",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
     {
       "nome": "Molina & Company",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
     {
       "nome": "Quelli del Centro",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
     {
       "nome": "I Carristi di Santomio",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
     {
       "nome": "Quelli dell'Ultimo Banco",
+      "sito": "https://www.carnevaledimalo.it/",
       "comune": "Malo",
       "provincia": "vicenza"
     },
