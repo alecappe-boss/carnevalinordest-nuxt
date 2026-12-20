@@ -2,7 +2,7 @@
  "sfilate": [
   {
    "data": "2027-01-10",
-   "comune": "Castagnole",
+   "comune": "Castagnole di Paese",
    "provincia": "treviso",
    "note": "Pomeriggio"
   },
@@ -25,8 +25,23 @@
   },
   {
    "data": "2027-01-17",
+   "comune": "Pieve del Grappa",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-17",
+   "comune": "Tarzo",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-17",
    "comune": "Vedelago",
    "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-17",
+   "comune": "Villafranca Padovana",
+   "provincia": "padova"
   },
   {
    "data": "2027-01-17",
@@ -57,6 +72,21 @@
    "provincia": "venezia"
   },
   {
+   "data": "2027-01-23",
+   "comune": "Rosà",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-01-23",
+   "comune": "Sandrigo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-01-23",
+   "comune": "Zero Branco",
+   "provincia": "treviso"
+  },
+  {
    "data": "2027-01-24",
    "comune": "Camposampiero",
    "provincia": "padova"
@@ -74,18 +104,23 @@
   },
   {
    "data": "2027-01-24",
-   "comune": "Giavera del Montello",
+   "comune": "Casella d'Asolo",
    "provincia": "treviso"
   },
   {
    "data": "2027-01-24",
-   "comune": "Zero Branco",
+   "comune": "Giavera del Montello",
    "provincia": "treviso"
   },
   {
    "data": "2027-01-30",
    "comune": "Campodarsego",
    "provincia": "padova"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Preganziol",
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-30",
@@ -97,6 +132,11 @@
    "comune": "Santa Lucia di Piave",
    "provincia": "treviso",
    "note": "Notturna"
+  },
+  {
+   "data": "2027-01-30",
+   "comune": "Spinea",
+   "provincia": "venezia"
   },
   {
    "data": "2027-01-30",
@@ -112,14 +152,23 @@
   },
   {
    "data": "2027-01-31",
-   "comune": "Fellette",
-   "provincia": "vicenza",
-   "note": "Frazione di Romano d’Ezzelino"
+   "comune": "Fellette di Romano d'Ezzelino",
+   "provincia": "vicenza"
   },
   {
    "data": "2027-01-31",
    "comune": "Lonigo",
    "provincia": "vicenza"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Malo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Martellago",
+   "provincia": "venezia"
   },
   {
    "data": "2027-01-31",
@@ -129,7 +178,22 @@
   },
   {
    "data": "2027-01-31",
+   "comune": "Motta di Livenza",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "Paese",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-01-31",
    "comune": "Ponte San Nicolò",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-01-31",
+   "comune": "San Giorgio delle Pertiche",
    "provincia": "padova"
   },
   {
@@ -146,6 +210,11 @@
    "data": "2027-02-05",
    "comune": "Lido di Venezia",
    "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-05",
+   "comune": "Marostica",
+   "provincia": "vicenza"
   },
   {
    "data": "2027-02-05",
@@ -183,6 +252,16 @@
   },
   {
    "data": "2027-02-06",
+   "comune": "Noventa di Piave",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-06",
+   "comune": "Quarto d'Altino",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-06",
    "comune": "Schio",
    "provincia": "vicenza"
   },
@@ -209,8 +288,38 @@
   },
   {
    "data": "2027-02-07",
+   "comune": "Cornuda",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-07",
    "comune": "Fontanelle",
    "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Malo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Padova",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Salzano",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "San Donà di Piave",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-07",
+   "comune": "Schio",
+   "provincia": "vicenza"
   },
   {
    "data": "2027-02-07",
@@ -253,6 +362,11 @@
   },
   {
    "data": "2027-02-09",
+   "comune": "Malo",
+   "provincia": "vicenza"
+  },
+  {
+   "data": "2027-02-09",
    "comune": "Treviso",
    "provincia": "treviso"
   },
@@ -267,6 +381,11 @@
    "comune": "Presina",
    "provincia": "padova",
    "note": "Frazione di Piazzola sul Brenta"
+  },
+  {
+   "data": "2027-02-13",
+   "comune": "Rossano Veneto",
+   "provincia": "vicenza"
   },
   {
    "data": "2027-02-14",
@@ -291,6 +410,11 @@
   },
   {
    "data": "2027-02-14",
+   "comune": "Quinto di Treviso",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-14",
    "comune": "Sernaglia della Battaglia",
    "provincia": "treviso"
   },
@@ -302,13 +426,53 @@
   },
   {
    "data": "2027-02-20",
+   "comune": "Badoere di Morgano",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-20",
    "comune": "Farra di Soligo",
    "provincia": "treviso",
    "note": "Pomeriggio"
   },
   {
+   "data": "2027-02-20",
+   "comune": "Galliera Veneta",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-21",
+   "comune": "Cordenons",
+   "provincia": "pordenone"
+  },
+  {
+   "data": "2027-02-21",
+   "comune": "Dolo",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-21",
+   "comune": "Marcon",
+   "provincia": "venezia"
+  },
+  {
    "data": "2027-02-21",
    "comune": "Nervesa della Battaglia",
+   "provincia": "treviso"
+  },
+  {
+   "data": "2027-02-21",
+   "comune": "Remanzacco",
+   "provincia": "udine"
+  },
+  {
+   "data": "2027-02-27",
+   "comune": "Cadoneghe",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-27",
+   "comune": "Mogliano Veneto",
    "provincia": "treviso"
   },
   {
@@ -324,15 +488,75 @@
   },
   {
    "data": "2027-02-28",
+   "comune": "Carmignano di Brenta",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-28",
+   "comune": "Fossò",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-02-28",
    "comune": "Jesolo",
    "provincia": "venezia",
    "note": "Pomeriggio"
+  },
+  {
+   "data": "2027-02-28",
+   "comune": "Massanzago",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-02-28",
+   "comune": "Pordenone",
+   "provincia": "pordenone"
   },
   {
    "data": "2027-03-06",
    "comune": "Merlengo",
    "provincia": "treviso",
    "note": "Sera"
+  },
+  {
+   "data": "2027-03-07",
+   "comune": "Annone Veneto",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-03-07",
+   "comune": "Fiesso d'Artico",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-03-13",
+   "comune": "Vigodarzere",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-03-14",
+   "comune": "Camponogara",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-03-14",
+   "comune": "Conselve",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-03-14",
+   "comune": "Scorzè",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-03-20",
+   "comune": "Cavarzere",
+   "provincia": "venezia"
+  },
+  {
+   "data": "2027-03-21",
+   "comune": "Lignano Sabbiadoro",
+   "provincia": "udine"
   },
   {
    "data": "2027-03-21",
@@ -352,10 +576,25 @@
    "note": "Notturna"
   },
   {
+   "data": "2027-04-03",
+   "comune": "Villa del Conte",
+   "provincia": "padova"
+  },
+  {
+   "data": "2027-04-24",
+   "comune": "Montegrotto Terme",
+   "provincia": "padova"
+  },
+  {
    "data": "2027-05-08",
    "comune": "Albignasego",
    "provincia": "padova",
    "note": "Notturna"
+  },
+  {
+   "data": "2027-06-28",
+   "comune": "Rosolina Mare",
+   "provincia": "rovigo"
   }
  ]
 }
