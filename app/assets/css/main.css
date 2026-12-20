@@ -7,7 +7,7 @@
   body { @apply bg-carta-50 text-notte-950 font-sans antialiased; font-feature-settings: 'ss01'; }
   h1, h2, h3, h4 { @apply font-display tracking-tight; font-variation-settings: 'wdth' 90; }
   ::selection { @apply bg-oro-400 text-notte-950; }
-  :focus-visible { @apply outline outline-[3px] outline-offset-2 outline-cielo-500 rounded-md; }
+  :focus-visible { @apply outline outline-[3px] outline-offset-2 outline-viola-500 rounded-md; }
 }
 
 @layer components {
@@ -20,7 +20,7 @@
   .btn-scuro { @apply btn bg-notte-900 text-white hover:bg-notte-800 hover:-translate-y-0.5; }
   .chip { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold transition; }
   .card { @apply rounded-3xl bg-white ring-1 ring-notte-900/5 shadow-[0_1px_2px_rgba(12,20,53,.04),0_12px_32px_-16px_rgba(12,20,53,.18)]; }
-  .nastro { background: linear-gradient(90deg, #eb2484 0 33.3%, #fbc314 33.3% 66.6%, #098be2 66.6%); }
+  .nastro { background: linear-gradient(90deg, #eb2484 0 33.3%, #914bb7 33.3% 66.6%, #01b79c 66.6%); }
 }
 
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }

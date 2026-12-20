@@ -18,5 +18,5 @@
 <script setup lang="ts">
 useSeoMeta({ title: 'Contatti', description: 'Segnala una sfilata, un rinvio o la storia di un gruppo, o chiedi la rimozione di una foto.' })
 const { social } = useSocial()
-const canali = social.map((s, i) => ({ t: s.label, href: s.href, icon: s.icon, bg: ['bg-magenta-500', 'bg-[#e02b20]', 'bg-[#1877f2]'][i], d: ['Il modo più veloce: un messaggio privato a @carnevali_nordest.', 'Commenta i video o iscriviti al canale.', 'Segui la pagina per sapere di nuove date e rinvii.'][i] }))
+const canali = social.map((s, i) => ({ t: s.label, href: s.href, icon: s.icon, bg: ['bg-magenta-500', 'bg-viola-500', 'bg-menta-500'][i], d: ['Il modo più veloce: un messaggio privato a @carnevali_nordest.', 'Commenta i video o iscriviti al canale.', 'Segui la pagina per sapere di nuove date e rinvii.'][i] }))
 </script>

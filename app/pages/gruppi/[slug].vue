@@ -1,15 +1,16 @@
 <template>
   <div v-if="g">
     <section class="relative overflow-hidden bg-notte-950 text-white">
-      <div class="absolute inset-0 opacity-50"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true, posizione: posizioneHero(g.foto) }" /></div>
+      <div class="absolute inset-0 opacity-50" :class="g.foto && fotoLogo.has(g.foto) ? 'xl:hidden' : ''"><MediaThumb :item="{ tipo: 'foto', titolo: g.nome, url: g.foto, tonalita: hueOf(g.slug), senzaEtichetta: true, posizione: posizioneHero(g.foto) }" /></div>
+      <img v-if="g.foto && fotoLogo.has(g.foto)" :src="g.foto" :alt="g.nome" class="absolute right-[max(2rem,calc(50%-34rem))] top-1/2 z-[1] hidden aspect-[3/2] h-[62%] max-h-[22rem] -translate-y-1/2 rounded-3xl object-cover shadow-2xl ring-1 ring-white/20 xl:block">
       <div class="absolute inset-0 bg-gradient-to-r from-notte-950 via-notte-950/85 to-notte-950/30" />
       <ConfettiSky :density="25" class="opacity-50" />
-      <div class="wrap relative pb-24 pt-8 sm:pb-28 sm:pt-16">
+      <div class="wrap relative z-[2] pb-24 pt-8 sm:pb-28 sm:pt-16">
         <div><NuxtLink to="/gruppi" class="inline-flex items-center gap-2 text-sm font-semibold text-white/70 hover:text-white">
           <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6" /></svg> Tutti i gruppi
         </NuxtLink></div>
         <p class="kicker mt-8 flex text-oro-500 sm:mt-10">{{ g.comune ? `${g.comune} · provincia di ${g.provincia_nome}` : 'Gruppo di carnevale' }}</p>
-        <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[0.95] sm:text-7xl">{{ g.nome }}</h1>
+        <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[0.95] sm:text-7xl" :class="g.foto && fotoLogo.has(g.foto) ? 'xl:max-w-[calc(100%-26rem)]' : ''">{{ g.nome }}</h1>
         <a v-if="g.instagram" :href="`https://www.instagram.com/${g.instagram}/`" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Seguili su Instagram: @{{ g.instagram }}</a>
         <a v-else-if="g.facebook" :href="g.facebook" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex"><svg viewBox="0 0 24 24" class="mr-2 h-5 w-5 fill-current" aria-hidden="true"><path :d="fbIcon" /></svg>Seguili su Facebook</a>
         <a v-else-if="g.sito" :href="g.sito" target="_blank" rel="noopener" class="btn-oro mt-8 inline-flex">Visita il sito del carnevale</a>

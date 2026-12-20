@@ -4,7 +4,7 @@
     <section class="relative isolate overflow-hidden bg-notte-950 text-white">
       <ConfettiSky :density="90" />
       <div class="absolute -right-40 -top-40 -z-10 h-[34rem] w-[34rem] rounded-full bg-viola-600/35 blur-3xl" />
-      <div class="absolute -bottom-32 -left-32 -z-10 h-[30rem] w-[30rem] rounded-full bg-cielo-600/30 blur-3xl" />
+      <div class="absolute -bottom-32 -left-32 -z-10 h-[30rem] w-[30rem] rounded-full bg-viola-600/30 blur-3xl" />
       <div class="absolute right-[18%] top-[30%] -z-10 h-64 w-64 rounded-full bg-magenta-500/20 blur-3xl" />
 
       <div class="wrap relative grid items-center gap-12 pb-36 pt-16 sm:pt-24 lg:grid-cols-[1.25fr_1fr] lg:pb-44">
@@ -132,7 +132,7 @@
           <NuxtLink v-for="(p, i) in stats?.province" :key="p.slug" v-reveal="i * 70" :to="`/calendario/${annoCorrente}?provincia=${p.slug}`"
             class="group relative overflow-hidden rounded-3xl p-5 sm:p-6 ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-white/30"
             :class="p.principale ? 'col-span-2 sm:col-span-1 lg:col-span-4 bg-white/[0.07] min-h-[9rem] sm:min-h-[13rem]' : 'col-span-1 lg:col-span-3 bg-white/[0.04] min-h-[8rem] sm:min-h-[10rem]'">
-            <span class="absolute right-5 top-5 h-3 w-3 rounded-full" :class="['bg-magenta-500', 'bg-oro-500', 'bg-cielo-500', 'bg-viola-500', 'bg-menta-500', 'bg-oro-400', 'bg-magenta-500', 'bg-cielo-500'][i]" />
+            <span class="absolute right-5 top-5 h-3 w-3 rounded-full" :class="['bg-magenta-500', 'bg-oro-500', 'bg-arancio-500', 'bg-viola-500', 'bg-menta-500', 'bg-oro-400', 'bg-magenta-500', 'bg-arancio-500'][i]" />
             <p class="text-xs font-bold uppercase tracking-widest text-white/65">{{ p.regione === 'Veneto' ? 'Veneto' : 'Friuli' }}</p>
             <p class="mt-2 font-display font-extrabold" :class="p.principale ? 'text-3xl sm:text-4xl' : 'text-xl sm:text-2xl'">{{ p.nome }}</p>
             <p class="absolute bottom-5 left-5 right-5 text-sm sm:bottom-6 sm:left-6 text-white/60"><b class="text-white">{{ p.comuni }}</b> {{ p.comuni === 1 ? 'comune' : 'comuni' }} · <b class="text-white">{{ p.sfilate }}</b> sfilate</p>
@@ -145,7 +145,7 @@
     <section class="[content-visibility:auto] [contain-intrinsic-size:auto_700px] py-24">
       <div class="wrap flex flex-wrap items-end justify-between gap-6">
         <div v-reveal>
-          <p class="kicker text-cielo-600">Chi sfila</p>
+          <p class="kicker text-viola-600">Chi sfila</p>
           <h2 class="mt-3 text-4xl font-extrabold sm:text-5xl">I gruppi e i loro carri</h2>
         </div>
         <div class="flex items-center gap-3">
@@ -261,7 +261,7 @@ const gruppo = computed(() => prossima.value ? [{ id: prossima.value.id, comune:
 const primeRighe = computed(() => gruppo.value.slice(0, 3))
 const restoRighe = computed(() => gruppo.value.slice(3))
 const linkSfilata = (x: { comune_slug: string }) => `/sfilate/${annoCorrente.value}/${x.comune_slug}`
-const tinte = ['bg-magenta-500', 'bg-cielo-500', 'bg-viola-500', 'bg-notte-800', 'bg-menta-500', 'bg-oro-600']
+const tinte = ['bg-magenta-500', 'bg-arancio-500', 'bg-viola-500', 'bg-notte-800', 'bg-menta-500', 'bg-oro-600']
 const hue = hueOf
 const gutter = 'max(1.25rem, calc((100vw - 80rem) / 2 + 2rem))'
 const comuniNomi = ['Jesolo', 'Caorle', 'San Donà di Piave', 'Paese', 'Vazzola', 'Motta di Livenza', 'Piove di Sacco', 'Cittadella', 'Spinea', 'Marcon', 'Rosolina Mare', 'Lignano', 'Prata di Pordenone', 'Pojana Maggiore']

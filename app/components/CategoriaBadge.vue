@@ -2,7 +2,7 @@
 <script setup lang="ts">
 defineProps<{ c: string }>()
 const m: Record<string, [string, string]> = {
-  rinvio: ['Rinvio', 'bg-oro-100 text-[#8a6500]'], novita: ['Novità', 'bg-cielo-100 text-cielo-700'],
+  rinvio: ['Rinvio', 'bg-oro-100 text-[#8a6500]'], novita: ['Novità', 'bg-viola-100 text-viola-600'],
   resoconto: ['Resoconto', 'bg-viola-100 text-viola-700'], avviso: ['Avviso', 'bg-magenta-100 text-magenta-700'],
 }
 </script>

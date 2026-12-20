@@ -4,7 +4,7 @@
 <script setup lang="ts">
 const props = withDefaults(defineProps<{ density?: number }>(), { density: 70 })
 const cv = ref<HTMLCanvasElement>()
-const COLORS = ['#eb2484', '#fbc314', '#fdef59', '#098be2', '#914bb7', '#01b79c', '#fda339', '#ffffff']
+const COLORS = ['#eb2484', '#fbc314', '#fdef59', '#914bb7', '#01b79c', '#fda339', '#ffffff']
 const avvia = () => {
   const c = cv.value!, ctx = c.getContext('2d')!
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches

@@ -8,7 +8,7 @@
       </NuxtLink>
 
       <nav class="hidden items-center gap-1 lg:flex" aria-label="Principale">
-        <NuxtLink v-for="l in links" :key="l.to" :to="l.to" class="relative rounded-full px-4 py-2 text-[0.95rem] font-semibold text-white/80 transition hover:text-white [&.router-link-active]:bg-white/10 [&.router-link-active]:text-white">{{ l.label }}</NuxtLink>
+        <NuxtLink v-for="l in links" :key="l.to" :to="l.to" class="relative rounded-full px-4 py-2 text-[0.95rem] font-semibold text-white/80 transition hover:text-white [&.router-link-active]:bg-white/10 [&.router-link-active]:text-white" :class="{ '!bg-white/10 !text-white': route.path === l.to || route.path.startsWith(l.to + '/') }">{{ l.label }}</NuxtLink>
       </nav>
 
       <div class="flex items-center gap-2">

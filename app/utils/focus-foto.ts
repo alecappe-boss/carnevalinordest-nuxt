@@ -120,4 +120,23 @@ export const focusFoto: Record<string, string> = {
   "/gruppi/treppo-piccolo.jpg": "66% 61%"
 }
 
+// Foto che sono loghi o illustrazioni, non foto di persone: nella scheda si mostrano intere, non ritagliate.
+export const fotoLogo = new Set([
+  '/gruppi/l-officina-dei-sogni.jpg',
+  '/gruppi/i.custodi.del.tempo.aps.jpg',
+  '/gruppi/carnevaledelveneto.jpg',
+  '/gruppi/carnevaledimalo.jpg',
+  '/gruppi/la-vecchia-guardia-carnevalesca.jpg',
+  '/gruppi/gli-ultimi-del-millennio.jpg',
+  '/gruppi/molina-company.jpg',
+  '/gruppi/quelli-del-centro.jpg',
+  '/gruppi/i-carristi-di-santomio.jpg',
+  '/gruppi/contrada-san-giusto.jpg',
+  '/gruppi/contrada-santi-martiri.jpg',
+  '/gruppi/contrada-centro.jpg',
+  '/gruppi/contrada-piazzale.jpg',
+  '/gruppi/contrada-spareda.jpg',
+  '/gruppi/contrada-cavanella.jpg'
+])
+
 export const posizioneHero = (foto?: string | null) => (foto && focusFoto[foto]) || 'center 72%'

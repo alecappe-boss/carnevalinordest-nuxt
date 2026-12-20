@@ -475,6 +475,7 @@
     {
       "nome": "L'Allegra Compagnia di Porcellengo",
       "comune": "Paese",
+      "facebook": "https://www.facebook.com/lallegra.compagnia.9/",
       "provincia": "treviso"
     },
     {
@@ -508,26 +509,31 @@
     {
       "nome": "Contrada Cavanella",
       "comune": "Concordia Sagittaria",
+      "facebook": "https://www.facebook.com/p/Comitato-Carnevale-Concordia-100090181860476/",
       "provincia": "venezia"
     },
     {
       "nome": "Contrada Centro",
       "comune": "Concordia Sagittaria",
+      "facebook": "https://www.facebook.com/p/Comitato-Carnevale-Concordia-100090181860476/",
       "provincia": "venezia"
     },
     {
       "nome": "Contrada Piazzale",
       "comune": "Concordia Sagittaria",
+      "facebook": "https://www.facebook.com/p/Comitato-Carnevale-Concordia-100090181860476/",
       "provincia": "venezia"
     },
     {
       "nome": "Contrada Santi Martiri",
       "comune": "Concordia Sagittaria",
+      "facebook": "https://www.facebook.com/p/Comitato-Carnevale-Concordia-100090181860476/",
       "provincia": "venezia"
     },
     {
       "nome": "Contrada Spareda",
       "comune": "Concordia Sagittaria",
+      "facebook": "https://www.facebook.com/p/Comitato-Carnevale-Concordia-100090181860476/",
       "provincia": "venezia"
     },
     {
@@ -823,6 +829,7 @@
     },
     {
       "nome": "L'Officina dei Sogni",
+      "instagram": "lofficinadeisogni_official",
       "provincia": "padova"
     }
   ]
