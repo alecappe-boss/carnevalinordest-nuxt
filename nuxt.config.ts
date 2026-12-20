@@ -3,7 +3,7 @@ export default defineNuxtConfig({
   future: { compatibilityVersion: 4 },
   components: [{ path: '~/components', pathPrefix: false }],
   modules: ['@nuxtjs/tailwindcss', '@nuxtjs/sitemap'],
-  css: ['@fontsource-variable/bricolage-grotesque', '@fontsource-variable/manrope', '@fontsource-variable/caveat', '~/assets/css/main.css'],
+  css: ['@fontsource-variable/bricolage-grotesque', '@fontsource-variable/manrope', '~/assets/css/main.css'],
   // Dominio non ancora scelto: segnaposto, da aggiornare prima del rilascio
   site: { url: 'https://carnevalinordest.example', name: 'Carnevali Nordest' },
   // /calendario ripete il calendario dell'anno corrente: in sitemap resta solo l'indirizzo con l'anno

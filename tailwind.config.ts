@@ -17,7 +17,6 @@ export default <Partial<Config>>{
       fontFamily: {
         display: ['"Bricolage Grotesque Variable"', 'system-ui', 'sans-serif'],
         sans: ['"Manrope Variable"', 'system-ui', 'sans-serif'],
-        hand: ['"Caveat Variable"', 'cursive'], // solo per le didascalie a pennarello delle card dei gruppi
       },
       keyframes: { marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } } },
       animation: { marquee: 'marquee 40s linear infinite' },
