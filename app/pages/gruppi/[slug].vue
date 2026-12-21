@@ -28,7 +28,11 @@
     <section class="wrap py-10 sm:py-16">
       <div v-reveal class="max-w-3xl">
         <p class="kicker text-magenta-600">La storia</p>
-        <p v-if="g.storia" class="mt-4 font-display text-2xl font-semibold leading-snug sm:text-3xl">{{ g.storia }}</p>
+        <template v-if="g.storia">
+          <!-- il primo capoverso è il "titolo" della storia, gli altri il racconto -->
+          <p class="mt-4 font-display text-2xl font-semibold leading-snug sm:text-3xl">{{ paragrafi[0] }}</p>
+          <p v-for="(p, i) in paragrafi.slice(1)" :key="i" class="mt-5 text-lg leading-relaxed text-notte-800">{{ p }}</p>
+        </template>
         <p v-else class="mt-4 text-lg text-notte-700/80">La storia di questo gruppo è in arrivo. Fai parte del gruppo e conosci com'è nato? <NuxtLink to="/contatti" class="font-semibold text-notte-900 underline decoration-oro-500 decoration-2 underline-offset-4">Raccontamelo</NuxtLink>.</p>
       </div>
     </section>
@@ -122,4 +126,5 @@ useSeoMeta({
   title: g.value!.comune ? `${g.value!.nome} · ${g.value!.comune}` : g.value!.nome,
   description: g.value!.comune ? `${g.value!.nome} (${g.value!.comune}, ${g.value!.provincia_nome}): gruppo di carnevale, storia e foto e video di ogni stagione.` : `${g.value!.nome}: gruppo di carnevale del Veneto e del Friuli, con storia e foto e video di ogni stagione.`,
 })
+const paragrafi = computed(() => (g.value?.storia ?? '').split(/\n\s*\n/).map((x: string) => x.trim()).filter(Boolean))
 </script>
