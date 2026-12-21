@@ -43,7 +43,7 @@
         <ul class="mt-8 grid gap-3 sm:mt-10 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           <li v-for="(a, i) in g.anni" :key="a.anno" v-reveal="(i % 3) * 70">
             <button class="group relative block aspect-[16/9] w-full overflow-hidden rounded-3xl text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-2xl" :aria-label="`Apri la galleria del ${a.anno}`" @click="annoAperto = a.anno">
-              <div class="absolute inset-0 transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="a.media[0] ?? { tipo: 'foto', titolo: String(a.anno), url: null, tonalita: hueOf(g.slug + a.anno) }" /></div>
+              <div class="absolute inset-0 transition-transform duration-700 group-hover:scale-105"><MediaThumb :item="a.media[0] ?? { tipo: 'foto', titolo: String(a.anno), url: null, tonalita: hueOf(g.slug + a.anno), senzaEtichetta: true }" /></div>
               <div class="absolute inset-0 bg-notte-950/45 transition group-hover:bg-notte-950/30" />
               <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
                 <p class="font-display text-7xl font-extrabold leading-none drop-shadow-lg sm:text-8xl">{{ a.anno }}</p>

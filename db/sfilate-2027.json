@@ -3,8 +3,7 @@
   {
    "data": "2027-01-10",
    "comune": "Castagnole di Paese",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-10",
@@ -14,14 +13,12 @@
   {
    "data": "2027-01-16",
    "comune": "Istrana",
-   "provincia": "treviso",
-   "note": "Sera"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-16",
    "comune": "Vazzola",
-   "provincia": "treviso",
-   "note": "Notturna"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-17",
@@ -51,20 +48,17 @@
   {
    "data": "2027-01-17",
    "comune": "Volpago del Montello",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-23",
    "comune": "Crocetta del Montello",
-   "provincia": "treviso",
-   "note": "Tardo pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-23",
    "comune": "Marano Vicentino",
-   "provincia": "vicenza",
-   "note": "Notturna"
+   "provincia": "vicenza"
   },
   {
    "data": "2027-01-23",
@@ -99,8 +93,7 @@
   {
    "data": "2027-01-24",
    "comune": "Casale sul Sile",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-24",
@@ -130,8 +123,7 @@
   {
    "data": "2027-01-30",
    "comune": "Santa Lucia di Piave",
-   "provincia": "treviso",
-   "note": "Notturna"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-30",
@@ -141,8 +133,7 @@
   {
    "data": "2027-01-30",
    "comune": "Valdobbiadene",
-   "provincia": "treviso",
-   "note": "Tardo pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-31",
@@ -173,8 +164,7 @@
   {
    "data": "2027-01-31",
    "comune": "Montebelluna",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-01-31",
@@ -224,20 +214,17 @@
   {
    "data": "2027-02-06",
    "comune": "Castelfranco Veneto",
-   "provincia": "treviso",
-   "note": "Diurna e notturna"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-06",
    "comune": "Falzè di Trevignano",
-   "provincia": "treviso",
-   "note": "Sera"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-06",
    "comune": "Gaiarine",
-   "provincia": "treviso",
-   "note": "Notturna"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-06",
@@ -247,8 +234,7 @@
   {
    "data": "2027-02-06",
    "comune": "Maserada sul Piave",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-06",
@@ -324,14 +310,12 @@
   {
    "data": "2027-02-07",
    "comune": "Thiene",
-   "provincia": "vicenza",
-   "note": "Diurna"
+   "provincia": "vicenza"
   },
   {
    "data": "2027-02-07",
    "comune": "Vittorio Veneto",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-09",
@@ -352,8 +336,7 @@
   {
    "data": "2027-02-09",
    "comune": "Conegliano",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-09",
@@ -373,8 +356,7 @@
   {
    "data": "2027-02-13",
    "comune": "Caorle",
-   "provincia": "venezia",
-   "note": "Notturna"
+   "provincia": "venezia"
   },
   {
    "data": "2027-02-13",
@@ -421,8 +403,7 @@
   {
    "data": "2027-02-14",
    "comune": "Stra",
-   "provincia": "venezia",
-   "note": "Pomeriggio"
+   "provincia": "venezia"
   },
   {
    "data": "2027-02-20",
@@ -432,8 +413,7 @@
   {
    "data": "2027-02-20",
    "comune": "Farra di Soligo",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-20",
@@ -478,8 +458,7 @@
   {
    "data": "2027-02-27",
    "comune": "Pieve di Soligo",
-   "provincia": "treviso",
-   "note": "Pomeriggio"
+   "provincia": "treviso"
   },
   {
    "data": "2027-02-28",
@@ -499,8 +478,7 @@
   {
    "data": "2027-02-28",
    "comune": "Jesolo",
-   "provincia": "venezia",
-   "note": "Pomeriggio"
+   "provincia": "venezia"
   },
   {
    "data": "2027-02-28",
@@ -515,8 +493,7 @@
   {
    "data": "2027-03-06",
    "comune": "Merlengo",
-   "provincia": "treviso",
-   "note": "Sera"
+   "provincia": "treviso"
   },
   {
    "data": "2027-03-07",
@@ -566,14 +543,12 @@
   {
    "data": "2027-04-03",
    "comune": "Codevigo",
-   "provincia": "padova",
-   "note": "Notturna"
+   "provincia": "padova"
   },
   {
    "data": "2027-04-03",
    "comune": "Prata di Pordenone",
-   "provincia": "pordenone",
-   "note": "Notturna"
+   "provincia": "pordenone"
   },
   {
    "data": "2027-04-03",
@@ -588,8 +563,7 @@
   {
    "data": "2027-05-08",
    "comune": "Albignasego",
-   "provincia": "padova",
-   "note": "Notturna"
+   "provincia": "padova"
   },
   {
    "data": "2027-06-28",

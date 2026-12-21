@@ -17,7 +17,7 @@
         <div class="aspect-[3/4] overflow-hidden rounded-3xl shadow-2xl ring-1 ring-notte-900/10">
           <img v-if="s.locandina" :src="s.locandina" :alt="`Locandina del Carnevale di ${s.comune} ${s.anno}`" class="h-full w-full object-cover" />
           <div v-else class="relative h-full w-full">
-            <MediaThumb :item="{ tipo: 'foto', titolo: 'Locandina', url: null, tonalita: hueOf(s.comune_slug) }" />
+            <MediaThumb :item="{ tipo: 'foto', titolo: 'Locandina', url: null, tonalita: hueOf(s.comune_slug), senzaEtichetta: true }" />
             <p class="absolute inset-x-0 bottom-6 text-center text-sm font-bold uppercase tracking-widest text-white/90">Locandina in arrivo</p>
           </div>
         </div>
