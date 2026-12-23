@@ -29,9 +29,18 @@
       <div v-reveal class="max-w-3xl">
         <p class="kicker text-magenta-600">La storia</p>
         <template v-if="g.storia">
-          <!-- il primo capoverso è il "titolo" della storia, gli altri il racconto -->
-          <p class="mt-4 font-display text-2xl font-semibold leading-snug sm:text-3xl">{{ paragrafi[0] }}</p>
-          <p v-for="(p, i) in paragrafi.slice(1)" :key="i" class="mt-5 text-lg leading-relaxed text-notte-800">{{ p }}</p>
+          <!-- formato in docs/linee-guida-storie.md: "## " titolo, righe "- ANNO | testo" cronologia, il resto paragrafi -->
+          <template v-for="(b, i) in blocchi" :key="i">
+            <h3 v-if="b.t === 'h'" class="mt-12 font-display text-2xl font-extrabold leading-tight sm:text-3xl">{{ b.testo }}</h3>
+            <ol v-else-if="b.t === 'ul'" class="mt-6 divide-y divide-notte-900/10 border-y border-notte-900/10">
+              <li v-for="(it, k) in b.voci" :key="k" class="grid gap-1 py-4 sm:grid-cols-[9rem_1fr] sm:gap-6">
+                <span class="font-display text-xl font-extrabold text-magenta-600">{{ it.anno }}</span>
+                <span class="text-lg leading-relaxed text-notte-800">{{ it.testo }}</span>
+              </li>
+            </ol>
+            <p v-else-if="b.t === 'lead'" class="mt-4 font-display text-xl font-semibold leading-snug sm:text-2xl">{{ b.testo }}</p>
+            <p v-else class="mt-5 text-lg leading-relaxed text-notte-800">{{ b.testo }}</p>
+          </template>
         </template>
         <p v-else class="mt-4 text-lg text-notte-700/80">La storia di questo gruppo è in arrivo. Fai parte del gruppo e conosci com'è nato? <NuxtLink to="/contatti" class="font-semibold text-notte-900 underline decoration-oro-500 decoration-2 underline-offset-4">Raccontamelo</NuxtLink>.</p>
       </div>
@@ -126,5 +135,17 @@ useSeoMeta({
   title: g.value!.comune ? `${g.value!.nome} · ${g.value!.comune}` : g.value!.nome,
   description: g.value!.comune ? `${g.value!.nome} (${g.value!.comune}, ${g.value!.provincia_nome}): gruppo di carnevale, storia e foto e video di ogni stagione.` : `${g.value!.nome}: gruppo di carnevale del Veneto e del Friuli, con storia e foto e video di ogni stagione.`,
 })
-const paragrafi = computed(() => (g.value?.storia ?? '').split(/\n\s*\n/).map((x: string) => x.trim()).filter(Boolean))
+// storia → blocchi: titolo ("## "), cronologia (righe "- ANNO | testo"), apertura (primo paragrafo) e paragrafi
+const blocchi = computed(() => {
+  const out: any[] = []
+  for (const raw of (g.value?.storia ?? '').split(/\n\s*\n/)) {
+    const x = raw.trim()
+    if (!x) continue
+    if (x.startsWith('## ')) out.push({ t: 'h', testo: x.slice(3).trim() })
+    else if (x.split('\n').every((r: string) => r.trim().startsWith('- '))) {
+      out.push({ t: 'ul', voci: x.split('\n').map((r: string) => { const [a, ...resto] = r.trim().slice(2).split(' | '); return { anno: a, testo: resto.join(' | ') } }) })
+    } else out.push({ t: out.length ? 'p' : 'lead', testo: x })
+  }
+  return out
+})
 </script>
