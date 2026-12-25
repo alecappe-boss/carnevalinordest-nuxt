@@ -38,8 +38,16 @@
                 <span class="text-lg leading-relaxed text-notte-800">{{ it.testo }}</span>
               </li>
             </ol>
-            <p v-else-if="b.t === 'lead'" class="mt-4 font-display text-xl font-semibold leading-snug sm:text-2xl">{{ b.testo }}</p>
-            <p v-else class="mt-5 text-lg leading-relaxed text-notte-800">{{ b.testo }}</p>
+            <article v-else-if="b.t === 'carro'" class="border-t border-notte-900/10 py-6" :class="[b.primo ? 'mt-6' : '', b.ultimo ? 'border-b' : '']">
+              <h4 class="font-display text-xl font-extrabold leading-snug sm:text-2xl"><span class="text-magenta-600">{{ b.anno }}</span> – <span v-html="md(b.titolo)" /></h4>
+              <p v-if="b.sub" class="mt-1 font-semibold text-notte-900" v-html="md(b.sub)" />
+              <figure v-if="b.foto?.length" class="mt-4 overflow-hidden rounded-2xl bg-notte-900/5">
+                <img :src="b.foto[1]" :alt="b.foto[0]" loading="lazy" class="mx-auto max-h-[34rem] w-full object-contain">
+              </figure>
+              <p v-if="b.testo" class="mt-4 text-lg leading-relaxed text-notte-800" v-html="md(b.testo)" />
+            </article>
+            <p v-else-if="b.t === 'lead'" class="mt-4 font-display text-xl font-semibold leading-snug sm:text-2xl" v-html="md(b.testo)" />
+            <p v-else class="mt-5 text-lg leading-relaxed text-notte-800" v-html="md(b.testo)" />
           </template>
         </template>
         <p v-else class="mt-4 text-lg text-notte-700/80">La storia di questo gruppo è in arrivo. Fai parte del gruppo e conosci com'è nato? <NuxtLink to="/contatti" class="font-semibold text-notte-900 underline decoration-oro-500 decoration-2 underline-offset-4">Raccontamelo</NuxtLink>.</p>
@@ -136,16 +144,27 @@ useSeoMeta({
   description: g.value!.comune ? `${g.value!.nome} (${g.value!.comune}, ${g.value!.provincia_nome}): gruppo di carnevale, storia e foto e video di ogni stagione.` : `${g.value!.nome}: gruppo di carnevale del Veneto e del Friuli, con storia e foto e video di ogni stagione.`,
 })
 // storia → blocchi: titolo ("## "), cronologia (righe "- ANNO | testo"), apertura (primo paragrafo) e paragrafi
+// testo semplice con **grassetto** e *corsivo*; il resto è escapato
+const md = (s: string) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>')
+// scheda di un carro: "### ANNO – titolo", riga "**edizione – posto**", poi il paragrafo
 const blocchi = computed(() => {
   const out: any[] = []
   for (const raw of (g.value?.storia ?? '').split(/\n\s*\n/)) {
     const x = raw.trim()
     if (!x) continue
-    if (x.startsWith('## ')) out.push({ t: 'h', testo: x.slice(3).trim() })
+    const ultimo = out[out.length - 1]
+    if (x.startsWith('### ')) {
+      const righe = x.split('\n').map((r: string) => r.trim())
+      const [anno, ...t] = righe[0].slice(4).split(' – ')
+      out.push({ t: 'carro', anno, titolo: t.join(' – '), sub: righe.slice(1).find((r: string) => !r.startsWith('!['))?.replace(/^\*\*|\*\*$/g, '') ?? '', testo: '', foto: (righe.slice(1).map((r: string) => r.match(/^!\[(.*)\]\((\/[^)\s]+)\)$/)).find(Boolean) ?? []).slice(1), primo: ultimo?.t !== 'carro' })
+    } else if (ultimo?.t === 'carro' && !ultimo.testo && !x.startsWith('## ') && !x.startsWith('### ')) ultimo.testo = x
+    else if (x.startsWith('## ')) out.push({ t: 'h', testo: x.slice(3).trim() })
     else if (x.split('\n').every((r: string) => r.trim().startsWith('- '))) {
       out.push({ t: 'ul', voci: x.split('\n').map((r: string) => { const [a, ...resto] = r.trim().slice(2).split(' | '); return { anno: a, testo: resto.join(' | ') } }) })
     } else out.push({ t: out.length ? 'p' : 'lead', testo: x })
   }
+  out.forEach((b, i) => { if (b.t === 'carro' && out[i + 1]?.t !== 'carro') b.ultimo = true })
   return out
 })
 </script>

@@ -27,3 +27,16 @@ Losson della Battaglia, frazione di Meolo (VE). Profilo Instagram: aps_fuorigiri
 - Collegamento tra il galeone «Santa Maria» e i carri del 2023 («I pirati») e del 2024 («Le Caravelle»): non documentato.
 - Risultati in classifica: non cercati e non trovati; il testo non ne riporta.
 - Ceggia 2025: solo dal video del gruppo «Pronti per sfilare a Ceggia» (22 febbraio 2025); non confermato dai programmi del Carnevale di Ceggia, che per le compagnie in concorso elenca altri gruppi.
+
+## Sezione «I carri» e foto (dicembre 2026)
+
+- Rimessa con 4 carri: 2023 «I pirati», 2024 «Le Caravelle», 2025 «L'Oriente», 2026 «Ralph Spaccatutto». Titoli e uscite da programmi, locandine e profilo Instagram; i comunicati del Carnevale di Venezia confermano «L'Oriente» (Mestre 2025) e «Ralph Spaccatutto» (Mestre 2026, «essere se stessi come atto di coraggio»).
+- Foto (post pubblici IG del gruppo, `public/gruppi/carri/aps-fuorigiri/`): 2024 galeone illuminato di notte (post del 27/01/2024); 2025 drago su rimorchio con trattore, ritagliata per togliere i sticker «Si parte / Pieve del Grappa» (post del 02/02/2025).
+- **Senza foto: 2023 e 2026.** Nessuna immagine del carro trovata su Instagram (profilo con post solo da gennaio 2024), né nei comunicati del Carnevale di Venezia (PDF con solo grafiche), né sul web. Il 2026 resta senza foto anche se l'unica immagine di cantiere, in bianco e nero, mostra solo una struttura non identificabile.
+- Il testo del 2025 («figura in groppa davanti a una muraglia di mattoni») descrive la foto; «Ceggia 2025» resta non confermato dai programmi.
+- 2023 «I pirati»: foto fornita dall'utente (galeone pirata in sfilata, di giorno); origine/fotografo non noti. La descrizione dice solo ciò che si vede nella foto. Resta senza foto solo il 2026.
+- 2025 «L'Oriente»: foto sostituita con una fornita dall'utente (drago e castello in strada, di giorno; origine non nota); descrizione aggiornata a quanto visibile (castello di pietra, figura femminile sulla torre). Sostituisce la nota precedente sulla foto del 2025.
+- 2026 «Ralph Spaccatutto»: foto fornita dall'utente (gigante con lecca-lecca e bambina su auto da corsa di dolci, di giorno); origine non nota; descrizione limitata a ciò che si vede. Ora tutti e quattro i carri hanno la foto.
+- Su richiesta dell'utente, sotto ogni anno dei carri di FuoriGiri **non** vanno elencate le uscite (Carbonera, Zero Branco, Villorba…): restano solo titolo, foto e descrizione. Le uscite documentate restano nel testo generale e in questo file.
+
+- Su richiesta dell'utente, dopo il titolo della sezione dei carri non c'è più il paragrafo introduttivo (rimosso da 20enni e FuoriGiri): la sezione parte direttamente con il primo carro.
